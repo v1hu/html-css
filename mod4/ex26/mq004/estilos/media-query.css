@@ -91,6 +91,7 @@ Grandes Telas (TV): acima de 1200px */
         img#pc { display: block; }
         img#tv { display: none; }
 }
+
 /* ------------------------------------------------------------------------ */
 
 @media screen and (min-width:1200px) {   /* GRANDES TELAS */
