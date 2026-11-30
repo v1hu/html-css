@@ -7,7 +7,7 @@ Projetos desenvolvidos durante os estudos de HTML5 e CSS3 e publicados gratuitam
 | 📜 **Projeto Cordel** | Site com efeito Parallax, desenvolvido durante o curso de HTML5 e CSS3 do Curso em Vídeo. | [Visualizar](https://v1hu.github.io/projeto-cordel) |
 | 🤖 **Projeto Android** | Página temática sobre a história do mascote Android, desenvolvida com HTML5 e CSS3. | [Visualizar](https://v1hu.github.io/projeto-android) |
 | 📱 **Projeto Redes Sociais** | Página interativa com simulação de perfis e navegação entre diferentes redes sociais, utilizando HTML5 e CSS3. | [Visualizar](https://v1hu.github.io/projeto-social) |
-
+| 🔐 **Projeto Login** | O projeto consiste na criação de uma interface de autenticação, simulando uma tela de login com campos para e-mail e senha, botões de acesso e recuperação de senha. A página utiliza um layout responsivo, adaptando sua estrutura e apresentação de acordo com o tamanho da tela, utilizando HTML5 e CSS3. | [Visualizar](v1hu.github.io/projeto-login/) |
 
 *Os projetos são atualizados conforme o avanço dos estudos e a implementação de novas funcionalidades.*
 
