@@ -128,7 +128,7 @@ Aprofundamento nas técnicas de organização e posicionamento de elementos com 
 - [x] Módulo 1 — Fundamentos de HTML5 e CSS3
 - [x] Módulo 2 — Aprimoramento de HTML5 e CSS3
 - [x] Módulo 3 — Projetos, Tabelas e Recursos Avançados
-- [ ] Módulo 4 — Formulários e Design Responsivo
+- [x] Módulo 4 — Formulários e Design Responsivo
 - [ ] Módulo 5 — Flexbox, Grid Layout e Projeto Final
 
 As etapas serão marcadas conforme forem concluídas.
