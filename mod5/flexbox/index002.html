@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flexible box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+/*---------- DIV CONTAINER CONFIG ---------------------------*/
+
+            div.container { /* PAI CONFIG */
+
+                                background-color: lightsalmon;
+                                border: 1px solid red;
+
+                                display: flex;  /* PRINCIPAL CONFIG */
+                                flex-flow: row nowrap;
+
+            div.item { /* FILHO CONFIG */
+
+                                background-color: lightblue;    
+                                border: 1px solid;
+                                text-align: center;
+
+                                 /* PRINCIPAL CONFIG */
+
+            }
+
+        </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 4 - Empacotamento e fluxo no Flexbox CSS</h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <p><mark><code>flex-wrap:</code></mark><u>Empacotamento ou encapsulamento, configura o comportamento do container (PAI)</u>.</p>
+
+                <p>O <b>padrão</b> é <mark><code>flex-wrap: nowrap;</code></mark> que é não quebrar, faz com que os blocos não saiam da sequência odernada.</p>
+
+<br>            
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-wrap.png" alt="imagem" class="img">
+                <img src="imagens/flex-wrap2.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+
+<br><hr><br>
+
+
+    <article>
+
+                <p><mark><code>flex-wrap: wrap;</code> </mark>Quando diminui o espaço, ele pega o <b>ultimo elemento</b>, considerando <u>direção row</u>, e quebra no sentido do <b>eixo transversal (cross-axis)</b>.</p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/wrap.png" alt="imagem" class="img">
+                <img src="imagens/wrap2.png" alt="imagem" class="img">
+                <img src="imagens/flex-wrap3.png" alt="imagem" class="img">
+                <img src="imagens/flex-wrap4.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+
+<br><hr><br>
+
+
+    <article>
+
+                <p><mark><code>flex-wrap: wrap-reverse;</code> </mark>Quando diminui o espaço, ele pega o <b>ultimo elemento</b>, considerando <u>direção row</u>, e quebra no sentido do <mark>OPOSTO</mark> <b>eixo transversal (cross-axis)</b>.</p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/w-reverse.png" alt="imagem" class="img">
+                <img src="imagens/w-reverse2.png" alt="imagem" class="img">
+                <img src="imagens/w-reverse3.png" alt="imagem" class="img">
+                <img src="imagens/w-reverse4.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+<br><hr><br>
+
+    <article>
+                <h1>flex-flow = flex-direction + flex-wrap (shorthand)</h1>
+
+                <p><mark><code>flex-direction:</mark> row / row-reverse / column / column-reverse;</p>
+                
+                <p><mark><code>flex-wrap:</mark> row / row-reverse / column / column-reverse;</p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-flow.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+    
+<br><hr><br>
+
+            <h1> Testando abaixo</h1>
+
+        <div class="container"> <!-- PAI -->
+
+                <div class="item">Exemplo de Bloco A</div> <!-- FILHO -->
+                <div class="item">Exemplo de Bloco B</div> <!-- FILHO -->
+                <div class="item">Exemplo de Bloco C</div> <!-- FILHO -->
+                <div class="item">Exemplo de Bloco D</div> <!-- FILHO -->
+                <div class="item">Exemplo de Bloco E</div> <!-- FILHO -->
+                <div class="item">Exemplo de Bloco F</div> <!-- FILHO -->
+                <div class="item">Exemplo de Bloco G</div> <!-- FILHO -->
+
+        </div>
+
+
+<br><hr><br>
+
+</body>
+
+        <p> <a class="botao" href="index001.html">Aula Anterior</a></p>
+
+         <p> <a class="botao" href="index003.html">Próxima Aula</a></p>
+
+
+</html>
