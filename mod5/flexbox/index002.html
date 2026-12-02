@@ -37,6 +37,7 @@
                     margin: auto;
 }
 
+
 /*---------- BOTAO CONFIG ---------------------------*/
 
             .botao {
@@ -80,7 +81,8 @@
                                 border: 1px solid red;
 
                                 display: flex;  /* PRINCIPAL CONFIG */
-                                flex-flow: row nowrap;
+
+                                flex-flow: row wrap;
 
             }
 
@@ -90,7 +92,7 @@
                                 border: 1px solid;
                                 text-align: center;
 
-                                 /* PRINCIPAL CONFIG */
+                                 flex: auto;/* PRINCIPAL CONFIG */
 
             }
 
@@ -109,9 +111,13 @@
 
     <article>
         
-                <p><mark><code>flex-wrap:</code></mark><u>Empacotamento ou encapsulamento, configura o comportamento do container (PAI)</u>.</p>
+                <p><b>
+                    <mark><code>flex-wrap:</code></mark>
+                </b><u>Empacotamento ou encapsulamento, configura o comportamento do container (PAI)</u>.</p>
 
-                <p>O <b>padrão</b> é <mark><code>flex-wrap: nowrap;</code></mark> que é não quebrar, faz com que os blocos não saiam da sequência odernada.</p>
+                <p>O <b>padrão</b> é <b>
+                    <mark><code>flex-wrap: nowrap;</code></mark>
+                </b> que é não quebrar, faz com que os blocos não saiam da sequência odernada.</p>
 
 <br>            
 
@@ -131,7 +137,9 @@
 
     <article>
 
-                <p><mark><code>flex-wrap: wrap;</code> </mark>Quando diminui o espaço, ele pega o <b>ultimo elemento</b>, considerando <u>direção row</u>, e quebra no sentido do <b>eixo transversal (cross-axis)</b>.</p>
+                <p><b>
+                    <mark><code>flex-wrap: wrap;</code> </mark>
+                </b>Quando diminui o espaço, ele pega o <b>ultimo elemento</b>, considerando <u>direção row</u>, e quebra no sentido do <b>eixo transversal (cross-axis)</b>.</p>
             
 <br>
 
@@ -154,7 +162,9 @@
 
     <article>
 
-                <p><mark><code>flex-wrap: wrap-reverse;</code> </mark>Quando diminui o espaço, ele pega o <b>ultimo elemento</b>, considerando <u>direção row</u>, e quebra no sentido do <mark>OPOSTO</mark> <b>eixo transversal (cross-axis)</b>.</p>
+                <p><b>
+                    <mark><code>flex-wrap: wrap-reverse;</code> </mark>
+                </b>Quando diminui o espaço, ele pega o <b>ultimo elemento</b>, considerando <u>direção row</u>, e quebra no sentido do <mark>OPOSTO</mark> <b>eixo transversal (cross-axis)</b>.</p>
             
 <br>
 
@@ -176,9 +186,13 @@
     <article>
                 <h1>flex-flow = flex-direction + flex-wrap (shorthand)</h1>
 
-                <p><mark><code>flex-direction:</code></mark> row / row-reverse / column / column-reverse;</p>
+                <p><b>
+                    <mark><code>flex-direction:</code></mark>
+                </b> row / row-reverse / column / column-reverse;</p>
                 
-                <p><mark><code>flex-wrap:</code></mark> row / row-reverse / column / column-reverse;</p>
+                <p><b>
+                    <mark><code>flex-wrap:</code></mark>
+                </b> row / row-reverse / column / column-reverse;</p>
             
 <br>
 
@@ -207,9 +221,27 @@
                 <div class="item">Exemplo de Bloco F</div> <!-- FILHO -->
                 <div class="item">Exemplo de Bloco G</div> <!-- FILHO -->
 
-        </div>
+        </div> <br>
 
-
+<p>
+    <b>
+        <code>
+            <b>div.container { </b> <br>
+        
+                                            display: flex;  <br>
+        
+                                            <mark>flex-flow: row wrap;</mark> <br>
+        
+                        } <br> <br>
+        
+                        <b>div.item { </b><br>
+        
+                                             <mark>flex: auto;</mark> <br>
+        
+                        }
+        </code>
+    </b>
+</p>
 <br><hr><br>
 
 </body>

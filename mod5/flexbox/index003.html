@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flexible box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+/*---------- MARK ---------------------------*/
+
+            .aula5 {
+
+                    background-color: red;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+/*---------- DIV CONTAINER CONFIG ---------------------------*/
+
+            div.container { /* PAI CONFIG */
+
+                                background-color: lightsalmon;
+                                border: 1px solid red;
+
+                                display: flex;  /* PRINCIPAL CONFIG */
+
+                                flex-flow: row wrap;
+
+            }
+
+            div.item { /* FILHO CONFIG */
+
+                                background-color: lightblue;    
+                                border: 1px solid;
+                                text-align: center;
+
+                                 flex: auto;/* PRINCIPAL CONFIG */
+
+            }
+
+        </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 5 - Alinhamento nos eixos Flexbox</h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <p> 
+                    
+                    Anatomia do <u>flex-container</u>, que é o <b>PAI</b>, onde vai conter todos os <u>itens</u> que são os <b>FILHOS.</b><br> 
+                    
+                    O container <b>(PAI)</b> vai ditar qual é o comportamento do itens <b>(FILHOS)</b> 
+
+                </p>
+                
+
+<br>            
+
+            <div class="imagem">
+
+                <img  src="imagens/align.png" alt="imagem" class="img">
+
+            </div> <br>
+
+
+                <p>
+                        Vamos aprender nessa aula, duas configurações para o container (PAI), e para isso vamos usar o exemplo acima, com a propriedade <mark><b><code>flex-flow: nowrap</code></b></mark> , vamos aprender como alinhar os itens nos <b>eixos principal (main-axis) e transversal (cross-axis)</b> usando as propriedades abaixo: <br> <br>
+
+                        <mark class="aula5"><b><code>justify-content:</code></b><br></mark>
+
+                        <mark><b><code>align-itens: </code></b></mark>
+
+                </p>
+
+    </article>
+
+
+<br><hr><br>
+
+
+    <article>
+
+                <p>
+                    <mark class="aula5"><b><code>justify-content:</code></b><br></mark>
+                    
+                    Faz o alinhamento em relação ao <b>eixo principal (main-axis)</b>, o main-axis tem dois pontos importantes, o <b>main-start</b> inicio do eixo principal e o <b>main-end</b>, final do eixo principal, pois são eles que vão dar o valor ao parametro <mark><b><code>justify-content:</code></b></mark>, o valor vai depender do <b>main-start</b> e do <b>main-end.</b>
+
+
+                
+                </p>
+            
+<br>
+    </article>
+
+
+<br><hr><br>
+
+
+    <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>justify-content: flex-start</code></b><br></mark>
+
+                    O primeiro item vai ficar grudado no <b>COMEÇO</b> do <b>eixo principal (main-axis)</b> começando no <b>main-start (pontilhado amarelo: imagem)</b>, e caso exista um <u>espaço livre</u> <b>(quadrado amarelo:imagem)</b> vai ficar sempre perto do <b>main-end</b> que é o <b>FINAL</b> do <b>eixo principal (main-axis)</b>
+
+                
+                </p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-start.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+<br><hr><br>
+
+     <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>justify-content: flex-end</code></b><br></mark>
+
+                    O primeiro item vai ficar grudado no <b>FINAL</b> do <b>eixo principal (main-axis)</b> começando no <b>main-end (pontilhado amarelo: imagem)</b>, e caso exista um <u>espaço livre</u> <b>(quadrado amarelo:imagem)</b> vai ficar sempre perto do <b>main-start</b> que é o <b>INICIO</b> do <b>eixo principal (main-axis)</b>
+
+                
+                </p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-end.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+    
+<br><hr><br>
+
+     <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>justify-content: center</code></b><br></mark>
+
+                    Calcula exatamente o <u>centro</u> do <b>container (pontilhado amarelo)</b>, vai por todo os itens nesse center, alinhados um ao lado do outro, em cima, ou abaixo, dependendo do flow, centralizado no meio do <b>eixo-principal (main-axis)</b>, e os <u>espaços livres</u>, vão ser distribuídos de forma igual no <b>mais-start</b> e no <b>main-end.</b> 
+
+                
+                </p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-center.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+<br><hr><br>
+
+</body>
+
+                <p> <a class="botao" href="index001.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index003.html">Próxima Aula</a></p>
+
+
+</html>
