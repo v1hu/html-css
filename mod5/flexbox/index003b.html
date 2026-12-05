@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+/*---------- MARK ---------------------------*/
+
+            .aula5 {
+
+                    background-color: red;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+/*---------- DIV CONTAINER CONFIG ---------------------------*/
+
+            div.container { /* PAI CONFIG */
+
+                                background-color: lightsalmon;
+                                border: 1px solid red;
+
+                                display: flex;  /* PRINCIPAL CONFIG */
+
+                                flex-flow: row wrap;
+
+            }
+
+            div.item { /* FILHO CONFIG */
+
+                                background-color: lightblue;    
+                                border: 1px solid;
+                                text-align: center;
+
+                                 flex: auto;/* PRINCIPAL CONFIG */
+
+            }
+
+        </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 5 - Alinhamento nos eixos Flexbox</h1>
+
+
+<br><hr><br>
+
+
+    <article>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/elign-items.png" alt="imagem" class="img">
+
+            </div> <br>
+
+
+                <p>
+                        Vamos aprender nessa aula, duas configurações para o container (PAI), e para isso vamos usar o exemplo acima, com a propriedade <mark><b><code>flex-flow: nowrap</code></b></mark> , vamos aprender como alinhar os itens nos <b>eixos principal (main-axis) e transversal (cross-axis)</b> usando as propriedades abaixo: <br> <br>
+
+                        <mark><b><code>justify-content:</code></b></mark> - ajuste no eixo principal (main-axis) <br>
+            
+
+                        <mark class="aula5"><b><code>align-items: </code></b></mark> - ajuste no eixo transversal (cross-axis)
+
+                </p>
+
+    </article>
+
+
+<br><hr><br>
+
+
+    <article>
+
+                <p>
+                    <mark class="aula5"><b><code>align-items: stretch</code></b><br></mark>
+                    
+                    Valor padrão do align-items : estica por padrão no sentido do cross-axis. <br>
+
+                <div class="imagem">
+
+                    <img  src="imagens/stretch.png" alt="imagem" class="img">
+
+                </div>
+
+
+                
+                </p>
+            
+<br>
+    </article>
+
+
+<br><hr><br>
+
+
+    <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>align-items: flex-start</code></b><br></mark>
+
+                    Faz grudar na parte do <u>inicio (cross-start)</u> do <b>eixo-transversal (cross-axis)</b>, e o espaço vazio vai ficar em baixo no cross-end
+
+                
+                </p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-start2.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+<br><hr><br>
+
+     <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>justify-content: flex-end</code></b><br></mark>
+
+                    Faz o itens colarem no <u>final (cross-end)</u> do <b>eixo-transversal (cross-axis)</b>, parte branca fica no cross-start
+
+                
+                </p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-end2.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+
+    
+<br><hr><br>
+
+     <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>justify-content: center</code></b><br></mark>
+
+                    Vai pegar o eixo-transversal (cross-axis), vai dividir na metade,  vai pegar o espaço livre vai colocar no inicio e no final do cross-axis.
+                </p>
+            
+<br>
+
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-center2.png" alt="imagem" class="img">
+
+            </div>
+
+
+    </article>
+<br><hr><br>
+
+</body>
+
+                <p> <a class="botao" href="index003a.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index004.html">Próxima Aula</a></p>
+
+
+</html>
