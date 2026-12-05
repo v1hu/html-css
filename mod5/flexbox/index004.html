@@ -22,6 +22,7 @@
                     padding: 0;
                     text-align: center;
                     line-height: 2;
+                    box-sizing: border-box;
 
                 }
 
@@ -31,17 +32,33 @@
 
             }
 
-            article {
+/*------------- TELA DE LOGIN ------------------*/
 
-                    max-width: 800px;
-                    margin: auto;
-}
-/*---------- MARK ---------------------------*/
+            body {
 
-            .aula5 {
+                background-color: lightcoral;
 
-                    background-color: red;
-}
+            }
+
+            main { /* PAI*/
+
+                background-color: lightgreen;
+                height: 100vh;
+                width: 100vw;
+
+                display: flex;
+                flex-flow: row nowrap;
+                justify-content: center;
+                align-items: center;
+
+            }
+            section {
+
+                background-color: lightseagreen;
+                height: 200px;
+                width: 200px;
+
+            }
 
 
 
@@ -85,29 +102,6 @@
 
             }
 
-/*---------- DIV CONTAINER CONFIG ---------------------------*/
-
-            div.container { /* PAI CONFIG */
-
-                                background-color: lightsalmon;
-                                border: 1px solid red;
-
-                                display: flex;  /* PRINCIPAL CONFIG */
-
-                                flex-flow: row wrap;
-
-            }
-
-            div.item { /* FILHO CONFIG */
-
-                                background-color: lightblue;    
-                                border: 1px solid;
-                                text-align: center;
-
-                                 flex: auto;/* PRINCIPAL CONFIG */
-
-            }
-
         </style>
 
 </head>
@@ -122,133 +116,55 @@
 
 
     <article>
+                <p>
+                        Para alinhar as coisas no <b>eixo-principal (main-axis)</b> usamos <mark><code>justify-content</code></mark>
+                </p>
 
+                <p>
+                        Para alinhar as coisas no <b>eixo-transversal (cross-axis)</b> usamos <mark><code>align-items</code></mark>
+                </p><br>
 
             <div class="imagem">
 
-                <img  src="imagens/elign-items.png" alt="imagem" class="img">
+                <img  src="imagens/centralizar.png" alt="imagem" class="img">
 
             </div> <br>
 
-
                 <p>
-                        Vamos aprender nessa aula, duas configurações para o container (PAI), e para isso vamos usar o exemplo acima, com a propriedade <mark><b><code>flex-flow: nowrap</code></b></mark> , vamos aprender como alinhar os itens nos <b>eixos principal (main-axis) e transversal (cross-axis)</b> usando as propriedades abaixo: <br> <br>
-
-                        <mark><b><code>justify-content:</code></b></mark> - ajuste no eixo principal (main-axis) <br>
-            
-
-                        <mark class="aula5"><b><code>align-items: </code></b></mark> - ajuste no eixo transversal (cross-axis)
-
+                        Vamos pegar as duas <b>propriedades no container</b> em que eu quero que o item fique <u>centralizado</u>, e vou colocar os dois com valor de <b>CENTER</b>
                 </p>
-
-    </article>
-
-
-<br><hr><br>
-
-
-    <article>
-
-                <p>
-                    <mark class="aula5"><b><code>align-items: stretch</code></b><br></mark>
-                    
-                    Valor padrão do align-items : estica por padrão no sentido do cross-axis. <br>
 
                 <div class="imagem">
 
-                    <img  src="imagens/stretch.png" alt="imagem" class="img">
-
+                        <img src="imagens/center.png" alt="imagem" class="img">
                 </div>
 
-
-                
-                </p>
-            
-<br>
     </article>
 
 
 <br><hr><br>
 
-
-    <article>
-
-                <p>
-
-                    <mark class="aula5"><b><code>align-items: flex-start</code></b><br></mark>
-
-                    Faz grudar na parte do <u>inicio (cross-start)</u> do <b>eixo-transversal (cross-axis)</b>, e o espaço vazio vai ficar em baixo no cross-end
-
-                
-                </p>
-            
-<br>
+            <h1>Praticando:</h1>
 
 
-            <div class="imagem">
+<main>
 
-                <img  src="imagens/flex-start2.png" alt="imagem" class="img">
+    <section>
 
-            </div>
+            <h1> Tela de Login </h1>
 
+    </section>
 
-    </article>
-
-<br><hr><br>
-
-     <article>
-
-                <p>
-
-                    <mark class="aula5"><b><code>justify-content: flex-end</code></b><br></mark>
-
-                    Faz o itens colarem no <u>final (cross-end)</u> do <b>eixo-transversal (cross-axis)</b>, parte branca fica no cross-start
-
-                
-                </p>
-            
-<br>
+</main>
 
 
-            <div class="imagem">
-
-                <img  src="imagens/flex-end2.png" alt="imagem" class="img">
-
-            </div>
-
-
-    </article>
-
-    
-<br><hr><br>
-
-     <article>
-
-                <p>
-
-                    <mark class="aula5"><b><code>justify-content: center</code></b><br></mark>
-
-                    Vai pegar o eixo-transversal (cross-axis), vai dividir na metade,  vai pegar o espaço livre vai colocar no inicio e no final do cross-axis.
-                </p>
-            
-<br>
-
-
-            <div class="imagem">
-
-                <img  src="imagens/flex-center2.png" alt="imagem" class="img">
-
-            </div>
-
-
-    </article>
 <br><hr><br>
 
 </body>
 
                 <p> <a class="botao" href="index003b.html">Aula Anterior</a></p>
 
-                <p> <a class="botao" href="index004.html">Próxima Aula</a></p>
+                <p> <a class="botao" href="index005.html">Próxima Aula</a></p>
 
 
 </html>

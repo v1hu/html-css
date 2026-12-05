@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+            <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+                * {
+
+                        font-family: Arial, Helvetica, sans-serif;
+                        margin: 0;
+                        padding: 0;
+                        text-align: center;
+                        line-height: 2;
+
+                }
+
+                code {
+
+                        font-family: 'JetBrains Mono';
+
+                }
+
+                article {
+
+                        max-width: 800px;
+                        margin: auto;
+                    
+                }
+
+
+
+    /*---------- BOTAO CONFIG ---------------------------*/
+
+                .botao {
+
+                        width: 120px;
+                        display: block;
+                        margin: 20px auto;
+                        padding: 5px;
+                        background-color: rgb(63, 167, 158);
+                        color: white;
+                        text-decoration: none;
+                        text-align: center;
+                        border: 3px solid black;
+                        text-shadow: 5px;
+
+                }
+
+                .botao:hover {
+
+                    background-color: red;
+                    
+                }
+
+
+    /*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+                .imagem {
+
+                        display: flex;
+                        justify-content: center;
+                        gap: 10px;
+                        flex-wrap: wrap;
+
+                }
+
+                .imagem img {
+
+                    width: 395px;
+
+                }
+
+
+
+            </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 7 - Alinhamento de elementos empacotados no Flexbox</h1>
+
+        <div class="imagem">
+            <img src="imagens/align-content.png" alt="">
+        </div>
+        <p>
+            No alinhamento de conteudo empacotado, é onde vamos decidir oque acontecer no <mark>quadrado amarelo (?) <b>(IMG)</b></mark>, que é ditado pela propriedade <mark><b><code>align-content</code></b></mark>.
+        </p><br>
+
+        <p>
+            <mark><b><code>justify-content:</code></b></mark> alinha o conteudo (items) dentro do <b>eixo-principal (main-axis)</b> <br>
+            <mark><b><code>align-items</code></b></mark> alinha o conteudo (items) dentro do <b>eixo-transversal (cross-axis)</b> <br>
+            <mark><b><code>align-content:</code></b></mark> alinha os elementos no <b>eixo-transversal (cross-axis)</b>, mas quando eles estão <u>empocotados</u>.
+
+        </p>
+
+<br><hr><br>
+
+            <h2>align-content: stretch</h2><br>
+
+            <p>
+                Esse valor é o padrão do align-content, ele vai pegar a dimensão inteira disponível (altura nesse exemplo), e vai <u>dividir em partes iguais</u> , pelo número de linhas (row) ou colunas (column) <b>(IMAGEM 1)</b>, vai pegar a dimensão do eixo-transversal (cross-axis) de todos os itens <b>(IMAGEM 3)</b>, e vai puxar para baixo ou para o lado.
+
+            </p><br>
+
+            <div class="imagem">
+                <img src="imagens/stretch1.png" alt="">
+                <img src="imagens/stretch2.png" alt="">
+                <img src="imagens/stretch3.png" alt="">
+                <img src="imagens/stretch4.png" alt="">
+            </div>
+
+            
+            <br><hr><br>
+
+            <h2>align-content: flex-start</h2><br>
+
+            <p>
+                Pega todos os elementos inclusive a quebra, vai colocar tudo em cima no <b>cross-start</b>, e reservar o espaço do <b>cross-end</b> para colocar o espaço em branco.
+
+            </p><br>
+
+            <div class="imagem">
+                <img src="imagens/ali-start.png" alt="">
+            </div>
+
+                        <br><hr><br>
+
+            <h2>align-content: flex-end</h2><br>
+
+            <p>
+                Pega todos os elementos inclusive a quebra, vai colocar em baixo no <b>cross-end</b>, e reservar o espaço do <b>cross-start</b> para colocar o espaço em branco.
+
+            </p><br>
+
+            <div class="imagem">
+                <img src="imagens/ali-end.png" alt="">
+            </div>
+
+                        <br><hr><br>
+
+            <h2>align-content: flex-center</h2><br>
+
+            <p>
+                Pega todos os elementos inclusive a quebra, vai centralizar tudo,  mas vai criar no <b>cross-start e cross-end</b> espaços em branco, esses espaços vão fazer os items ficarem alinhados ao centro do eixo-transversal(cross-axis).
+
+            </p><br>
+
+            <div class="imagem">
+                <img src="imagens/ali-center.png" alt="">
+            </div>
+
+                        <br><hr><br>
+            
+</body>
+
+                <p> <a class="botao" href="index004.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index005a.html">Próxima Aula</a></p>
+
+
+</html>
