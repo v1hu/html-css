@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+
+
+        </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 8 - Anatomia dos itens Flexbox</h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <p> 
+                    
+                    Anatomia do <u>flex-items</u>, que é o <b>FILHO</b>, que por padrão não são flexiveis, o cointainer que é o <b>PAI</b>, é flexivel. <br> 
+
+                </p>
+                
+
+<br>            
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-item.png" alt="imagem" class="img">
+
+            </div> <br>
+
+
+                <p>
+                        Vamos aprender nessa aula, duas configurações para o <b><mark><code>flex-item</code></mark> (FILHO)</b>, e para isso vamos usar o exemplo acima, com a propriedade <mark><b><code>flex-flow: row nowrap</code></b></mark> , vamos aprender como flexibilizar os <b>items(filhos)</b> com dois parametros iniciais: <br> <br>
+
+                        <mark style="background-color: red;"><b><code>order:</code></b></mark> <br>
+            
+
+                        <mark style="background-color: red;"><b><code>align-self: </code></b></mark>
+
+                </p>
+
+    </article>
+
+
+<br><hr><br>
+
+
+
+    <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>order:</code></b><br></mark>
+
+                    Todo o <b>ITEM(filho)</b> em um <b>COINTAINER(pai)</b>, tem por padrão <b>order:0</b> <br>
+
+                    <div class="imagem">
+
+                        <img  src="imagens/order0.png" alt="imagem" class="img">
+
+                    </div>
+
+                
+                </p>
+            
+<br>
+
+<p>
+
+                    <mark class="aula5"><b><code>order: 3 5 -2 0</code></b><br></mark>
+
+                    Quando quiser editar a ordem de exibição dos elementos, você pode aplicar a propriedade <b>order:</b> com valores diferentes:
+                    
+                    <br>
+
+                    <div class="imagem">
+
+                        <img  src="imagens/order1.png" alt="imagem" class="img">
+
+                    </div> <br>
+
+                    Basicamente oque vai acontecer, o proprio CSS vai reordenar, para que os número fiquem e ordem crescente, números negativos antes do ZERO e positivos depois do ZERO:
+                    
+                    <br><br>
+
+                    <div class="imagem">
+
+                        <img  src="imagens/order1.png" alt="imagem" class="img">
+
+                    </div>
+
+                
+                </p>
+
+    </article>
+
+<br><hr><br>
+
+     <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>align-self</code></b><br></mark>
+
+                    É um parametro que alinha cada um dos <b>items(filho)</b>, cada um pode ter um alinhamento diferente. <br><br>
+
+                    O <b><code>align-self</code></b>, ele se aplica aos itens, e funciona diretamente com o <b>eixo-transversal(cross-axis)</b>.
+
+                    <br><br>
+
+                    
+                <div class="imagem">
+
+                    <img  src="imagens/align-self.png" alt="imagem" class="img">
+
+                </div>  <br>
+
+                    <b><code>align-self:auto</code></b> <br>
+                    
+                    Ele herda a caracteristica de <u>alinhamento vertical</u> do <b>cointainer(PAI)</b> seja ele o align-content ou align-item.
+                    <br><br>
+
+                    <b><code>align-self:flex-start</code></b> <br>
+                    
+                    Alinhamento perto do <b>cross-start</b> começo do <b>eixo-transversal(cross-axis)</b>. 
+                    <br><br>
+
+                    <b><code>align-self:flex-end</code></b> <br>
+
+                    Alinhamento perto do <b>cross-end</b> final do <b>eixo-transversal(cross-axis)</b>. 
+                    <br><br>
+
+                    <b><code>align-self:center</code></b> <br>
+
+                    Alinhamento entre o <b>cross-start</b> e o <b>cross-end</b> no centro <b>eixo-transversal(cross-axis)</b>. 
+                    <br><br>
+
+                    <b><code>align-self:stretch</code></b> <br>
+
+                    alinhamento que estica para ocupar o espaço inteiro <b>eixo-transversal(cross-axis)</b>. 
+                    <br><br>
+                
+                </p>
+            
+<br>
+
+    </article>
+<br><hr><br>
+
+</body>
+
+                <p> <a class="botao" href="index005a.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index007.html">Próxima Aula</a></p>
+
+
+</html>
