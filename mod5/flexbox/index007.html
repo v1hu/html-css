@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+
+
+        </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 8 - Propriedade flex-basis em Flexbox</h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <p> 
+                    
+                    Anatomia do <u>flex-items</u>, que é o <b>FILHO</b>, que por padrão não são flexiveis, o cointainer que é o <b>PAI</b>, é flexivel. <br> 
+
+                </p>
+                
+
+<br>            
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-item.png" alt="imagem" class="img">
+
+            </div> <br>
+
+
+                <p>
+                        Vamos aprender nessa aula, mais uma configuração para o <b><mark><code>flex-item</code></mark> (FILHO)</b>, e para isso vamos usar o exemplo acima, com a propriedade <mark><b><code>flex-flow: row nowrap</code></b></mark> , vamos aprender como flexibilizar os <b>items(filhos)</b> com o parametro: <br> <br>
+
+                        <mark style="background-color: red;"><b><code>flex-basis:</code></b></mark> <br>
+            
+
+                </p>
+
+    </article>
+
+
+<br><hr><br>
+
+
+
+    <article>
+
+                <p>
+
+                    <mark class="aula5"><b><code>flex-basis: auto</code></b><br></mark>
+
+                    Esse parametro nos permite configurar o tamanho dos <b>items(filhos)</b>, que por padrão possui valor <b>auto</b>, ou seja, o tamanho do elemento do eixo, é ditada atraves do tamanho do conteudo, ele automatica vai aumentar a largura(row) no nosso exemplo, até que comporte o conteúdo, a largura(row), para cada elemento é dada atraves do tamanho do seu conteudo.   <br> <br>
+
+                    E se por acaso eu diminuir a parte branca, diminuindo o cointainer que esta no limite, lembrando que estamos usando <b>row nowrap</b>, entao ele vai tentar expremer ao máximo o conteúdo utilizando o espaço disponível que ele tem e mesmo que ele aumente muito, ele não vai expixar todo os items pelo cointainer, vai manter o tamanho automatico de acordo com o tamanho do conteúdo interno.
+
+                    <div class="imagem">
+
+                        <img  src="imagens/basis.png" alt="imagem" class="img">
+                        <img  src="imagens/basis1.png" alt="imagem" class="img">
+                        <img  src="imagens/basis2.png" alt="imagem" class="img">
+                        <img  src="imagens/basis3.png" alt="imagem" class="img">
+
+                    </div>
+
+                
+                </p>
+    </article>
+<br>
+
+<p>
+
+                    <mark class="aula5"><b><code>flex-basis: 200px</code></b><br></mark>
+
+                    Podemos ao inves de <b>auto</b>, termos um valor em <b>px</b>, no exemplo vamo ter três items de 200px, nesse caso ele não se adapta ao conteudo, ele fixa um valor de tamanho para todos items <b>(IMG1)</b>, com <b>px</b> podemos também deixa cada <b>items</b> com valores próprios <b>(IMG2)</b>, uma observação é que se cada <b>items(filho)</b> tem 200px, o <b>cointainer(PAI)</b>, tem que tem 600px no minimo, ou seja, utilizando o flex-basis, se eu colocar 200px para todos, ele vai ficar com 200px enquanto der, caso não exista espaço fisico para que todos tenham 200px, todos vão diminuir de forma igual <b>IMG3</b>, a ideia no eixo-principal é usar flex-basis ao inves de widht e heigth, na <b>IMG4</b> o alcaça o limite e o conteúdo quebra.
+                    
+                    <br>
+
+                    <div class="imagem">
+
+                        <img  src="imagens/basis200.png" alt="imagem" class="img">
+                        <img  src="imagens/basis100.png" alt="imagem" class="img">
+                        <img  src="imagens/basis600.png" alt="imagem" class="img">
+                        <img  src="imagens/basis500.png" alt="imagem" class="img">
+
+
+                    </div> <br>
+</p>
+<br><hr><br>
+
+</body>
+
+                <p> <a class="botao" href="index006.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index008.html">Próxima Aula</a></p>
+
+
+</html>
