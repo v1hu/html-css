@@ -133,21 +133,54 @@
                 <p>
 
                     <mark class="aula5"><b><code>flex-shrink: 1</code></b><br></mark>
-                    <mark class="aula5"><b><code>flex-grow: 0</code></b><br></mark>
+                    <mark class="aula5"><b><code>flex-grow: 0</code></b><br></mark><br>
 
-                    Tendo como base o exemplo dessa primeira imagem, vamos aprender a configuração dessas duas propriedades que tem esses valores como padrão. <br><br>
-
-                    <mark style="background-color: red;" class="aula5"><b><code>flex-shrink: 1 </code></b></mark> = <br>
-
-                    <mark style="background-color: red;" class="aula5"><b><code>flex-grow: 0 </code></b></mark> = pode encolher <br>
+                    Tendo como base o exemplo dessa primeira imagem, vamos aprender a configuração dessas duas propriedades que tem esses valores como padrão. <br>
 
                     <div class="imagem">
                         <img  src="imagens/flex.png"  alt="imagem" class="imagem">
                     </div> <br>
 
+                     <mark style="background-color: red;" class="aula5"><b><code>flex-shrink: 1 </code></b></mark> = pode encolher? sim, ele pode encolher, valor 0 = não pode encolher<br>
+
+                    <mark style="background-color: red;" class="aula5"><b><code>flex-grow: 0 </code></b></mark> = pode crescer? não pode crescer, valor 1 = pode crescer <br>
+
                     <div class="imagem">
                         <img  src="imagens/padrao.png"  alt="imagem" class="imagem">
-                    </div>
+                    </div><br>
+
+                    <u>DIMINUINDO</u> o <b>container(pai)</b> para ficar exatamente com <code>450px</code> ,não acontece nada visivelmente pois estamos dentro do limite <b>(IMG1)</b>, se diminuir para menos de <code>450px</code>, os <b>items(filhos)</b> encolhem, pois o <b><code>flex-shrink :1 </code></b> de cada <b>item(filhos)</b> esta configurado com valor 1 por padrão, ou seja, pode encolher.
+
+                    <div class="imagem">
+                        <img  src="imagens/padrao2.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/padrao3.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                    Se fizermos o inverso, de exatamente <code>450px</code>, nois vamos <u>AUMENTAR</u> o <b>cointainer(pai)</b>, oque acontece com os <b>items(filhos)</b>, eles mantém  seu tamanho fixo, porque o <b><code>flex-grow: 0</code></b>, isso é , não pode crescer.
+
+                    <div class="imagem">
+                        <img  src="imagens/padrao2.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/padrao4.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                    Agora vamos testar com <b><mark><code>flex-shrink: 1</code></mark></b> , e com <b><mark><code>flex-grow:1</code></mark></b>, ou seja, grow pode crescer também <b>(IMG2)</b>, aumentando o container eles crescem com o valor <code>flex-grow: 1</code>, se diminuir volta ao tamanho padrão <b>(IMG1)</b>, se eu quiser <b>items(filhos)</b> totalmente elasticos, ou seja, <b>diminuam</b> até o <b><u>seu</u> limite</b>, e <b>aumente</b> até o <b>limite da <u>tela</u></b>, você usa essas duas configurações com valor 1, essa configuração deixa os elementos altamente fluídos que crescem e aumentam a vontade.
+
+                    <div class="imagem">
+                        <img  src="imagens/padrao5.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/padrao6.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                    Agora vamos testar com o inverso do padrão <b><mark><code>flex-shrink: 0</code></mark></b> , e com <b><mark><code>flex-grow: 1</code></mark></b>, <u>DIMINUINDO</u> o <b>cointainer(pai)</b>, a interface quebra os <b>items(filhos)</b> ficam travados em <code>150px</code> dentro do cointainer, mesmo diminuindo, e acontece  um <b>overflow (vazamento)</b>, por conta do <b><code>flex-shrink: 0</code></b>, ou seja, esse valor está dizendo <b>"NÃO ENCOLHE = 0"</b>, e se aumentarmos o <b>cointainer(pai)</b>, ele cresce igual no exemplo anterior pois o <b><code>flex-grow:1</code></b>.
+
+                    <div class="imagem">
+                        <img  src="imagens/padrao7.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/padrao8.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+
+                    
+
+
 
                     
 

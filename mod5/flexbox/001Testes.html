@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+<!------------------------------- STYLE------------------------------>        
+
+        <style>
+
+                * {
+
+                                font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/*---------------------------------- DIV ------------------------------*/
+
+                div.container { /* PAI CONFIG */
+
+                                background-color: lightsalmon;
+                                border: 1px solid red;
+
+                                display: flex;  /* PRINCIPAL CONFIG */
+}
+
+                div.item { /* FILHO CONFIG */
+
+                                background-color: lightblue;    
+                                border: 1px solid;
+                                text-align: center;
+
+                                flex: auto; /* PRINCIPAL CONFIG */
+
+}
+
+/*---------------------------------- BOTÃO -------------------------------*/
+
+                .botao {
+
+                                width: 120px;
+                                display: block;
+                                margin: 20px auto;
+                                padding: 5px;
+                                background-color: rgb(63, 167, 158);
+                                color: white;
+                                text-decoration: none;
+                                text-align: center;
+                                border: 3px solid black;
+                                text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+}
+
+        </style>
+        
+<!---------------------------------- FIM STYLE ------------------------------->
+
+</head>
+
+
+<body>
+
+                        
+        <div class="container"> <!-- PAI -->
+
+                        <div class="item">A</div> <!-- FILHO -->
+                        <div class="item">B</div> <!-- FILHO -->
+                        <div class="item">C</div> <!-- FILHO -->
+                        <div class="item">D</div> <!-- FILHO -->
+                        <div class="item">E</div> <!-- FILHO -->
+                        <div class="item">F</div> <!-- FILHO -->
+                        <div class="item">G</div> <!-- FILHO -->
+
+        </div>
+<hr>
+
+
+</body>
+
+                <p> <a class="botao" href="index001.html">AULA 001</a></p>
+
+
+</html>
