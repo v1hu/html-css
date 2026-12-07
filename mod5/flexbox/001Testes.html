@@ -38,10 +38,24 @@
                                 border: 1px solid;
                                 text-align: center;
 
-                                flex-basis: 250px; /* PRINCIPAL CONFIG */
-                                flex-shrink: 1; /* PODE ENCOLHER*/
-                                flex-grow: 1;
+                                flex-basis: 200px; /* PRINCIPAL CONFIG */
 
+}
+
+                div#A { 
+                                flex-shrink:0;
+                                flex-grow:1;
+                                background-color: red;
+}
+                div#B { 
+                                flex-shrink: 1;
+                                flex-grow:1;        
+                                background-color: green;                
+}
+                div#C {                        
+                                flex-shrink: 8;
+                                flex-grow:1;
+                                background-color: yellow;
 }
 
 /*---------------------------------- BOTÃO -------------------------------*/
@@ -79,9 +93,9 @@
                         
         <div class="container"> <!-- PAI -->
 
-                        <div class="item">A</div> <!-- FILHO -->
-                        <div class="item">B</div> <!-- FILHO -->
-                        <div class="item">C</div> <!-- FILHO -->
+                        <div class="item" id="A">A</div> <!-- FILHO -->
+                        <div class="item" id="B">B</div> <!-- FILHO -->
+                        <div class="item" id="C">C</div> <!-- FILHO -->
 
         </div>
 <hr>
