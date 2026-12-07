@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+
+
+        </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 10 - A propriedade flex </h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <p> 
+                    
+                    No começo vimos a propriedade <b><code>flex:auto</code></b>, chegou a hora de aprofundar o conhecimento na propriedade e aprender os outros valores que ela aceita. <br> 
+
+                </p>
+                
+
+<br>            
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-item.png" alt="imagem" class="img">
+
+            </div> <br>
+
+
+                <p>
+                        Vamos aprender nessa aula, mais uma configuração para o <b><mark><code>flex-item</code></mark> (FILHO)</b>, e para isso vamos usar o exemplo acima, com a propriedade <mark><b><code>flex-flow: row nowrap</code></b></mark><br> <br>
+                        
+                        vamos simplificar o código, usando <b>shorthands</b> com as propriedades que aprendemos nas aulas passadas: <br> 
+
+                         <mark style="background-color: red;"><b><code>flex-basis: 0</code></b></mark> <br>
+                        <mark style="background-color: red;"><b><code>flex-shrink: 1</code></b></mark> <br>
+                        <mark style="background-color: red;"><b><code>flex-grow: 0</code></b></mark> <br>
+
+                        Na imagem abaixo configuramos um valor em todas as propriedades para cada <b>item(filho)</b>, basicamente quando vamos configurar os items , moldar a interface, o valor dessas propriedades são obrigatoriamente configuradas em todos os items(filho), para que sua interface funcione de uma maneira fluida é coerente, se risco de quebrar.
+                        <div class="imagem">
+                            <img src="./imagens/flexs.png" alt="">
+                        </div><br>
+
+                        Propriedade <b><code>flex:</code></b><br>
+
+                        <div class="imagem">
+                            <img src="imagens/flex-short0.png" alt="">
+                        </div><br>
+                        <b>ORDEM :</b> <mark style="background-color: red;"><b><code>grow</code></b> + <b><code>shrink</code></b> + <b><code>basis</code></b></mark>
+
+                        <div class="imagem">
+                            <img src="imagens/flex-short.png" alt="">
+                        </div>
+                    
+                    
+
+
+                </p>
+
+    </article>
+
+
+<br><hr><br>
+
+
+</body>
+
+                <p> <a class="botao" href="index008a.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index010.html">Próxima Aula</a></p>
+
+
+</html>
