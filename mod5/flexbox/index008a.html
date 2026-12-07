@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+
+
+        </style>
+
+</head>
+
+
+<body>
+                        
+        <h1> AULA 9 - Controle do tamanho de itens flexíveis </h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <p> 
+                    
+                    Anatomia do <u>flex-items</u>, que é o <b>FILHO</b>, que por padrão não são flexiveis, o cointainer que é o <b>PAI</b>, é flexivel. <br> 
+
+                </p>
+                
+
+<br>            
+
+            <div class="imagem">
+
+                <img  src="imagens/flex-item.png" alt="imagem" class="img">
+
+            </div> <br>
+
+
+                <p>
+                        Vamos aprender nessa aula, mais uma configuração para o <b><mark><code>flex-item</code></mark> (FILHO)</b>, e para isso vamos usar o exemplo acima, com a propriedade <mark><b><code>flex-flow: row nowrap</code></b></mark> , vamos aprender como crescer ou encolher os <b>items(filhos)</b> com o parametro: <br> <br>
+
+                        <mark style="background-color: red;"><b><code>flex-shrink: 1</code></b></mark> encolher<br>
+                        <mark style="background-color: red;"><b><code>flex-grow: 0</code></b></mark> crescer<br>
+
+                </p>
+
+    </article>
+
+
+<br><hr><br>
+
+
+
+    <article>
+
+                <p>
+                    <h3>Outros valores para :</h3>
+                    
+                    <mark style="background-color: rgb(231, 47, 255);" class="aula5"><b><code>flex-grow:</code></b><br></mark><br>
+
+                    
+
+                    Agora vamos testar um <mark><b><code>flex-grow:</code></b></mark> com 2 valores iguais e 1 diferente para cada <b>item(filho)</b>, o primeiro com <mark style="background-color: green;"><b><code>flex-grow:0</code></b> / <b><code>flex-grow:1</code></b> / <b><code>flex-grow:0</code></b></mark>, quando o <b>cointainer(pai)</b> <u>ESTICAR</u>, somente o <b>item(filho)</b> do meio, com valor 1 esticou, o outros continuaram com valor fixo.
+
+                    <div class="imagem">
+                        <img  src="imagens/flex-grow.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/flex-grow0.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+
+                    Agora vamos testar um <mark><b><code>flex-grow:</code></b></mark> com 3 valores diferentes para cada <b>item(filho)</b>, o primeiro com <mark style="background-color: green;"><b><code>flex-grow:0</code></b> / <b><code>flex-grow:1</code></b> / <b><code>flex-grow:2</code></b></mark>, quando o <b>cointainer(pai)</b> <u>ESTICAR</u>, o primeiro elemento vai se manter fixo, o segundo vai esticar, e o ultimo elemento, vai crescer o dobro do elemento do meio proporcionalmente.
+
+                    <div class="imagem">
+                        <img  src="imagens/flex-grow1.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/flex-grow2.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                     Agora vamos testar um <mark><b><code>flex-grow:</code></b></mark> com 2 valores iguais dobrados, e 1 diferente para cada <b>item(filho)</b>, o primeiro com <mark style="background-color: green;"><b><code>flex-grow:0</code></b> / <b><code>flex-grow:2</code></b> / <b><code>flex-grow:2</code></b></mark>, quando o <b>cointainer(pai)</b> <u>ESTICAR</u>, se os dois ultimos crescessem o dobro, o <b>items(filhos)</b> iriam quebrar o conteudo, tem que ter uma <b>proporção ou referência</b>, os dois elementos estão com valores 2, logo não tem diferença, logo tem a <u>mesma referência</u> e vão <u>crescer proporcionalmente iguais</u>, quando os valores são maiores que 0 e 1 devemos calcular a proporção.  
+
+                    <div class="imagem">
+                        <img  src="imagens/flex-grow3.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/flex-grow4.png"  alt="imagem" class="imagem">
+                    </div><br>
+                </p>
+    </article>
+<hr>
+
+
+<article>
+
+                <p>
+                    <h3>Outros valores para :</h3>
+                    
+                        <mark style="background-color: rgb(231, 47, 255);" class="aula5"><b><code>flex-shrink:</code></b><br></mark><br>
+
+                    
+
+                    Agora vamos testar um <mark><b><code>flex-shrink:</code></b></mark> com 2 valores iguais e 1 diferente para cada <b>item(filho)</b>, o primeiro com <mark style="background-color: green;"><b><code>flex-shrink:0</code></b> / <b><code>flex-shrink:1</code></b> / <b><code>flex-shrink:0</code></b></mark>, quando o <b>cointainer(pai)</b> <u>ENCOLHER</u>, somente o <b>item(filho)</b> do meio, com valor 1 encolheu, o outros continuaram com valor fixo.
+
+                    <div class="imagem">
+                        <img  src="imagens/flex-sh.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/flex-sh0.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                    Agora vamos testar um <mark><b><code>flex-shrink:</code></b></mark> com 3 valores diferentes para <b>item(filho)</b>, o primeiro com <mark style="background-color: green;"><b><code>flex-shrink:2</code></b> / <b><code>flex-shrink:0</code></b> / <b><code>flex-shrink:1</code></b></mark>, quando o <b>cointainer(pai)</b> <u>ENCOLHER</u>, somente o <b>item(filho)</b> do meio, com valor 0 não vai encolher, o com valor 1 vai encolher, e o com valor 2 vai encolher o dobro proprorcionamente ao tamanho do valor 1.
+
+                    <div class="imagem">
+                        <img  src="imagens/flex-sh1.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/flex-sh2.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                    
+
+                </p>
+    </article>
+
+<br><hr><br>
+
+<article>
+
+                <p>
+                    <h3>Trabalhando com as configurações juntas :</h3>
+                    
+                        <mark style="background-color: rgb(231, 47, 255);" class="aula5"><b><code>flex-basis + flex-grow + flex-shrink:</code></b><br></mark><br>
+
+                    <b>ITEM 1 (FILHO):</b> <b><code>flex-basis:150px / flex-grow: 0 / flex-shrink:1</code></b> <br>
+                    <b>ITEM 2 (FILHO):</b> <b><code>flex-basis:150px / flex-grow: 2 / flex-shrink:0</code></b> <br>
+                    <b>ITEM 3 (FILHO):</b> <b><code>flex-basis:150px / flex-grow: 1 / flex-shrink:2</code></b> <br><br>
+
+                    <b>ESTICANDO O CONTAINER(PAI) :</b>
+
+                    <div class="imagem">
+                        <img  src="imagens/flexs.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/flexs0.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                    <b>ENCOLHENDO O CONTAINER(PAI) :</b>
+
+                    <div class="imagem">
+                        <img  src="imagens/flexs.png"  alt="imagem" class="imagem">
+                        <img  src="imagens/flexs1.png"  alt="imagem" class="imagem">
+                    </div><br>
+
+                    <b>RESUMINDO, INTERFACE NORMAL , INTERFACE ESTICADA e INTERFACE REDUZIDA :</b>
+
+                    <div class="imagem">
+                        <img  src="imagens/flexs2.png"  alt="imagem" class="imagem">
+                    </div><br>
+                    
+
+                    
+
+                </p>
+    </article>
+
+</body>
+
+                <p> <a class="botao" href="index008.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index009.html">Próxima Aula</a></p>
+
+
+</html>
