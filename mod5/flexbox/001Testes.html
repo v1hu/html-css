@@ -29,6 +29,7 @@
                                 border: 1px solid red;
 
                                 display: flex;  /* PRINCIPAL CONFIG */
+                                flex-flow: row nowrap;
 }
 
                 div.item { /* FILHO CONFIG */
@@ -37,7 +38,9 @@
                                 border: 1px solid;
                                 text-align: center;
 
-                                flex: auto; /* PRINCIPAL CONFIG */
+                                flex-basis: 250px; /* PRINCIPAL CONFIG */
+                                flex-shrink: 1; /* PODE ENCOLHER*/
+                                flex-grow: 1;
 
 }
 
@@ -79,10 +82,6 @@
                         <div class="item">A</div> <!-- FILHO -->
                         <div class="item">B</div> <!-- FILHO -->
                         <div class="item">C</div> <!-- FILHO -->
-                        <div class="item">D</div> <!-- FILHO -->
-                        <div class="item">E</div> <!-- FILHO -->
-                        <div class="item">F</div> <!-- FILHO -->
-                        <div class="item">G</div> <!-- FILHO -->
 
         </div>
 <hr>
