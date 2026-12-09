@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+
+
+        </style>
+
+</head>
+ 
+
+<body>
+                        
+        <h1> AULA 17 - O que é Grid Layout? </h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <p> 
+                    
+                    Com o mesmo objetivo do <b>flexbox</b> , o <b>grid layout</b> vem para dar responsividade ao site, se adequar a tamanho de telas, cada um com sua particularidade, sendo aplicados a determinadas situações.
+
+                </p>
+                
+
+<br>            
+
+            <div class="imagem">
+
+                <img  src="imagens/grid.png" alt="imagem" class="img">
+
+            </div> <br>
+
+            <p>
+                    Grid layout nasceu para fazer interface de usuário, montar toda a interface do site, estrutura, onde ficara posicionado cada uma das coisas. <br><br>
+                    
+                    Já tinhamos o conceito de <b>cointainer(pai)</b> e de <b>items(filho)</b>, esses items vamos reordenar, reorganizar dentro do <b>container(pai)</b>, e vamos poder trabalhar com <b>medidas</b> <i>fixas</i> e <i>flexiveis</i>. <br> <br>
+
+                    O objetivo do <b>grid layout</b>, é basicamente criar interface, posicionar <b>items(filhos)</b> da grade, de uma maneira organizada, apresentavel e diversos tipos de tela. <br><br>
+
+            <div class="imagem">
+
+                <img  src="imagens/grid0.png" alt="imagem" class="img">
+                <img  src="imagens/grid1.png" alt="imagem" class="img">
+
+            </div>  
+
+            </p>
+
+    </article>
+    <br><hr>
+
+    <article>
+
+                <h3>Outros valores para flex:</h3>
+                
+
+
+
+    </article>
+
+<br><hr><br>
+
+
+</body>
+
+                <p> <a class="botao" href="index011.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index013.html">Próxima Aula</a></p>
+
+
+</html>
