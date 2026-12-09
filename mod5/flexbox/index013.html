@@ -118,10 +118,42 @@
 
     <article>
 
-                <h3>Outros valores para flex:</h3>
+                <h3>Anatomia:</h3>
                 
             <p>
 
+                Nessa aula vamos dar nome aos elementos da grid, no exemplo com <b>6 linhas(row)</b> x <b>6 colunas(column)</b><br><br>
+
+                <div class="imagem">
+
+                <img  src="imagens/grid2.png" alt="imagem" class="img">
+
+        </div> <br>
+                
+                <b><u><mark>Grid Container:</mark></u> </b>Todo <b>grid layout</b> é tem seu fundamento, é baseado em um elemento muito importante o <b>CONTAINER(pai)</b>, que é uma <u>caixa(container)</u> que vai conter outras <u>caixas(items)</u>, a especificação do css sempre vai ser no <b>container(pai).</b><br><br>
+
+                <b><u><mark>Grid Item:</mark></u></b> Da junção das grades (linhas pontilhadas), chamamos esse espaço de <b>grid item (filhos)</b> <br><br>
+
+
+        </p>
+        </article>
+<br><hr>
+
+<article>
+        <p>
+                <h3>Grid tracks:</h3>
+                
+        <div class="imagem">
+
+                <img  src="imagens/grid3.png" alt="imagem" class="img">
+
+        </div> <br>
+
+                <b><u><mark>Grid track:</mark></u> </b> Quando eu tenho vários <b>items</b> na mesma linha, e esses items vao desde o <u>inicio</u> da grade até o <u>final</u> da grade tanto de maneira <b>horizontal(row)</b> , quanto de maneira <b>vertical(column</b>) <br><br>
+
+                <b><u><mark>row track:</mark></u></b> track deitada, trilha de linha <br><br>
+
+                <b><u><mark>column track:</mark></u></b> track em pé, trilha de coluna <br><br>
 
 
             </p>
@@ -131,6 +163,89 @@
 
 <br><hr><br>
 
+<article>
+
+                <h3>Grid Lines:</h3>
+        <p>
+                
+        <div class="imagem">
+
+                <img  src="imagens/grid4.png" alt="imagem" class="img">
+                <img  src="imagens/grid5.png" alt="imagem" class="img">
+
+        </div> <br>
+
+                <b><u><mark>Grid line:</mark></u> </b> Linhas entre os <b>items(filhos)</b>, que podem ser <b>verticais que delimitam as tracks de colunas (column track)</b>, elas são numeradas, e sempre alinhadas da <b>ESQUERDA(1)</b> para <b>DIREITA(7)</b>, e temos grid lines <b>horizontais que delimitam a tracks de linha (row track), e também são numeradas de cima para baixo. </b> <br><br>
+
+                <b><u><mark>6 row tracks x 7 grid lines</mark></u></b> 
+
+            </p>
+
+
+    </article>
+
+<br><hr><br>
+
+<article>
+
+        <h3>Delimitando items:</h3>
+        <p>
+
+                <b>IMG:</b> A Linha <b>6</b> também é a <b>-2</b>, essa área delimitada começa na <b>linha 2 do eixo vertical (grid line)</b> , e termina na <b>grid line 6</b>, e no lugar de falar que a área vai do <b>2 ao 6</b>, fica mais fácil dizer que ele vai da <b>linha 2 até a penultima (2/-2) </b>
+                
+        <div class="imagem">
+
+                <img  src="imagens/grid6.png" alt="imagem" class="img">
+
+        </div>
+                 A numeração das <b>grid lines</b>, podem ser <u>positivas ou negativas</u>, a contagem fica inversa, servem como endereços, cada grid lines podem ter 2 nomes, imaginando, a <u>primeira linha</u> é <b>1</b> e a <u>ultima linha</u> é <b>-1</b>, seguindo esse raciocinio, a <u>segunda linha</u> é a <b>2</b>, e a <u>penultima linha</u> é a <b>-2</b>, a <u>terceira linha</u> é a <b>3</b>, e a <u>ante-penultima</u> é a <b>-3</b> <br>
+
+                 
+
+            </p>
+
+
+    </article>
+
+    <br><hr><br>
+
+<article>
+
+        <h3>Grid Área:</h3>
+        <p>
+
+                Quando eu pego um conjunto de <b>items(filhos)</b>, e trato eles como um agrupamento, eu tenho um <b>grid line verticais </b> ela vai do <b>2 ao 5 (2/-3)</b>, e nas <b>grid lines horizontais</b> ela vai do <b>2 ao 5 (2/-3) </b> 
+                
+        <div class="imagem">
+
+                <img  src="imagens/grid7.png" alt="imagem" class="img">
+
+        </div><br>
+        </p>
+</article>
+   <br><hr><br>
+<article>
+        <h3>Grid Gap:</h3>
+<p>
+                 Outra coisa importante que pode usar para facilitar o design, é adicionar um espaço entre os <b>items(filhos).</b> <br>
+
+                 <mark><b>Grid gap:</b></mark> conseguimos alterar milimetricamente o tamanho do gap, sem alterar o tamanho do <b>items(filho)</b>, 
+
+        <div class="imagem">
+
+                <img  src="imagens/grid8.png" alt="imagem" class="img">
+                <img  src="imagens/grid9.png" alt="imagem" class="img">
+                <img  src="imagens/grid10.png" alt="imagem" class="img">
+                <img  src="imagens/grid11.png" alt="imagem" class="img">
+
+        </div>
+                 
+
+            </p>
+
+
+    </article>
+    <br><hr><br>
 
 </body>
 
