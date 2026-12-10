@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Flex box</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+
+
+        </style>
+
+</head>
+ 
+
+<body>
+                        
+        <h1> AULA 20 - CSS Grid Layout na prática (parte 1) </h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <h3>Principais propriedades do cointainer do Grid Layout</h3>
+
+            <div class="imagem">
+
+                <img  src="imagens/propriedade.png" alt="imagem" class="img">
+
+            </div> <br>
+
+
+
+    </article>
+<br><hr>
+
+    <article>
+
+                <h3>Grid Container:</h3>
+                
+            <p>
+                Dessa vez o exemplo vai ser um grid 3x3, ou seja, 3 tracks e cada track tem 4 lines,  a linha amarela representa o <b>grid container</b>, que vai conter toda a estrutura da grade, uma observação, o <b>grid layout</b> é conhecido como uma estutura <u>bidimensional</u>, trabalha tanto com formato row e column por ser bidimensional, enquanto do <b>flexbox</b>, é uma estutura <u>unidimensional</u> você escolhe se vai estar em formato de linha(row) ou de coluna(column),um ou outro por ser unidimensional. <br><br>
+
+                Para criar um <b>Grid container</b>, eu vou pegar o elemento(grid-container), e no CSS vai colocar <b><code>display: grid;</code></b>, ele vira um <b>grid container</b> e tudo que estiver dentro dele vira <b>grid-items</b>
+
+                <br><br>
+
+        <div class="imagem">
+
+                <img  src="imagens/grid-container.png" alt="imagem" class="img">
+
+        </div> <br>
+                
+                <h3>Exemplo:</h3>
+
+            Começamos adicionando <mark><code>display:grid;</code></mark>, mas de inicio não muda nada, pois o padrão do grid, sem nenhuma configuração, ele é um grid de uma coluna e varias linhas.
+
+        <div class="imagem">
+                    
+                <img  src="imagens/grid-container0.png" alt="imagem" class="img">
+                <img  src="imagens/grid-container1.png" alt="imagem" class="img">
+
+        </div> <br>
+
+        Porém adicionando <mark><code>grid-template-columns:auto auto;</code></mark> quando eu adiciono essa propriedade, eu to dizendo que o <b>container(pai)</b> é um <b>GRID</b> (<code>display:grid;</code>), e ele vai ter o seguinte <b>template de colunas: auto auto;</b>, eu estou dizendo para o CSS, transforma esse grid em um grid de duas colunas e eles se reposicionam conforme a <b>IMG1</b> abaixo, se ao inves de <b>"auto auto"</b>, fossem <b>"auto auto auto"</b>, seria um grid com 3 colunas conforme a <b>IMG2</b> abaixo, e o parametro <b>"auto"</b> ele diz que o tamanho vai ser automaticamente calculado a largura dele, para que todos os três (autos) tenham o mesmo tamanho.
+
+        <div class="imagem">
+                    
+                <img  src="imagens/grid-container2.png" alt="imagem" class="img">
+                <img  src="imagens/grid-container3.png" alt="imagem" class="img">
+
+        </div><br>
+
+        Outra configuração que podemos adicionar é <mark><code>grid-template-rows: 100px 100px 100px;</code></mark>, olhando a tabela abaixo ela tem 3 colunas(columns) que é começa por <b>A/B/C</b>, e tem 3 linhas que começa por <b>A/D/G</b>, eu também posso configurar as estruturas das linhas, no exemplo cada linha ficou com <code>100px</code> de altura, a grid área teria <code>300px</code> de altura, eu quero que todos os <b>items(filhos)</b> tenham <code>100px</code> cada um, o <b>container(pai)</b> vai aumentar e todos o <b>items(filhos)</b> vão passar a ter <code>100px</code> e vão se distribuir automaticamente pelo espaço.
+
+        <div class="imagem">
+                    
+                <img  src="imagens/grid-container4.png" alt="imagem" class="img">
+                <img  src="imagens/grid-container5.png" alt="imagem" class="img">
+
+        </div>
+
+        Outra configuração que podemos adicionar é <mark><code>grid-gap: 20px;</code></mark>, ele cria um espaço padrão entre os <b>items(filhos)</b>, no caso foi configurado 20px para cada gap, da para  configurar o gap por linha e para coluna separados, <b>grid gap</b> é a propriedade que muda todos ao mesmo tempo, o gap na imagem abaixo foi representado pela linha laranja, se diminuir os 20px fica mais espremido, se aumenta os 20px eles ficam mais espaçados.
+
+        <div class="imagem">
+                    
+                <img  src="imagens/grid-container6.png" alt="imagem" class="img">
+
+        </div>
+
+        </p>
+        </article>
+<br><hr>
+
+
+
+
+</body>
+
+                <p> <a class="botao" href="index013.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index015.html">Próxima Aula</a></p>
+
+
+</html>
