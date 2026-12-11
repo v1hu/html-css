@@ -97,7 +97,7 @@
 
     <article>
         
-                <h3>Principais propriedades do cointainer do Grid Layout</h3>
+                <h3>Principais propriedades do cointainer do Grid Layout (Parte 2)</h3>
 
             <div class="imagem">
 
@@ -105,6 +105,9 @@
 
             </div> <br>
 
+            <mark><b><code>Align</code></b></mark> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>verticalmente</u>, de cima para baixo ou de baixo para cima.  <br><br>
+
+            <mark><b><code>Justify</code></b></mark> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>horizontalmente</u>, da direita para esquerda ou esquerda para direita.  <br><br>
 
 
     </article>
@@ -112,55 +115,52 @@
 
     <article>
 
-                <h3>Grid Container:</h3>
+                <h3>Align-items:</h3>
                 
             <p>
-                Dessa vez o exemplo vai ser um grid 3x3, ou seja, 3 tracks e cada track tem 4 lines,  a linha amarela representa o <b>grid container</b>, que vai conter toda a estrutura da grade, uma observação, o <b>grid layout</b> é conhecido como uma estutura <u>bidimensional</u>, trabalha tanto com formato row e column por ser bidimensional, enquanto do <b>flexbox</b>, é uma estutura <u>unidimensional</u> você escolhe se vai estar em formato de linha(row) ou de coluna(column),um ou outro por ser unidimensional. <br><br>
+                <b><code>Align</code></b> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>verticalmente</u>, de cima para baixo ou de baixo para cima  <br>
 
-                Para criar um <b>Grid container</b>, eu vou pegar o elemento(grid-container), e no CSS vai colocar <b><code>display: grid;</code></b>, ele vira um <b>grid container</b> e tudo que estiver dentro dele vira <b>grid-items</b>
-
-                <br><br>
-
+                Usando de base os exemplos da aula passada, com um <b>grid 3x3 e 7 items</b>
         <div class="imagem">
 
                 <img  src="../flexbox/imagens/grid-container.png" alt="imagem" class="img">
 
         </div> <br>
-                
-                <h3>Exemplo:</h3>
 
-            Começamos adicionando <mark><code>display:grid;</code></mark>, mas de inicio não muda nada, pois o padrão do grid, sem nenhuma configuração, ele é um grid de uma coluna e varias linhas.
+            Partindo do <b>HTML e CSS</b> dos ultimos exemplos.
 
         <div class="imagem">
                     
                 <img  src="../flexbox/imagens/grid-container0.png" alt="imagem" class="img">
-                <img  src="../flexbox/imagens/grid-container1.png" alt="imagem" class="img">
+                <img  src="../flexbox/imagens/grid-container5.png" alt="imagem" class="img">
 
         </div> <br>
 
-        Porém adicionando <mark><code>grid-template-columns:auto auto;</code></mark> quando eu adiciono essa propriedade, eu to dizendo que o <b>container(pai)</b> é um <b>GRID</b> (<code>display:grid;</code>), e ele vai ter o seguinte <b>template de colunas: auto auto;</b>, eu estou dizendo para o CSS, transforma esse grid em um grid de duas colunas e eles se reposicionam conforme a <b>IMG1</b> abaixo, se ao inves de <b>"auto auto"</b>, fossem <b>"auto auto auto"</b>, seria um grid com 3 colunas conforme a <b>IMG2</b> abaixo, e o parametro <b>"auto"</b> ele diz que o tamanho vai ser automaticamente calculado a largura dele, para que todos os três (autos) tenham o mesmo tamanho.
+        Porém adicionando <mark><code>Align-items:stretch;</code></mark> quando eu adiciono essa propriedade, em que <b>stretch</b> é o valor padrão, cada <b>items</b> são representados por cara quadrado laranja, vai pegar o <b>items</b> e vai esticar até ele caber dentro da grade verticalmente, até colar nas <b>grid-lines</b>
 
         <div class="imagem">
                     
-                <img  src="../flexbox/imagens/grid-container2.png" alt="imagem" class="img">
-                <img  src="../flexbox/imagens/grid-container3.png" alt="imagem" class="img">
+                <img  src="imagens/stretch.png" alt="imagem" class="img">
+                <img  src="imagens/stretch0.png" alt="imagem" class="img">
 
         </div><br>
 
-        Outra configuração que podemos adicionar é <mark><code>grid-template-rows: 100px 100px 100px;</code></mark>, olhando a tabela abaixo ela tem 3 colunas(columns) que é começa por <b>A/B/C</b>, e tem 3 linhas que começa por <b>A/D/G</b>, eu também posso configurar as estruturas das linhas, no exemplo cada linha ficou com <code>100px</code> de altura, a grid área teria <code>300px</code> de altura, eu quero que todos os <b>items(filhos)</b> tenham <code>100px</code> cada um, o <b>container(pai)</b> vai aumentar e todos o <b>items(filhos)</b> vão passar a ter <code>100px</code> e vão se distribuir automaticamente pelo espaço.
+        Outros valores que podemos adicionar ao <mark><code>Align-items:start;</code></mark>, quando eu coloco <b>start</b> ele pega todos o <b>items</b>, e alinhando verticalmente, coloca no inicio da <b>grade-line</b>. <br>
+
+        Outros valores que podemos adicionar ao <mark><code>Align-items:center;</code></mark>, quando eu coloco <b>center</b> ele pega todos o <b>items</b>, e alinhando verticalmente, e ficam no meio da <b>grade-line</b>. <br>
 
         <div class="imagem">
                     
-                <img  src="../flexbox/imagens/grid-container4.png" alt="imagem" class="img">
-                <img  src="../flexbox/imagens/grid-container5.png" alt="imagem" class="img">
+                <img  src="imagens/stretch1.png" alt="imagem" class="img">
+                <img  src="imagens/center.png" alt="imagem" class="img">
 
         </div>
 
-        Outra configuração que podemos adicionar é <mark><code>grid-gap: 20px;</code></mark>, ele cria um espaço padrão entre os <b>items(filhos)</b>, no caso foi configurado 20px para cada gap, da para  configurar o gap por linha e para coluna separados, <b>grid gap</b> é a propriedade que muda todos ao mesmo tempo, o gap na imagem abaixo foi representado pela linha laranja, se diminuir os 20px fica mais espremido, se aumenta os 20px eles ficam mais espaçados.
+        Outros valores que podemos adicionar ao <mark><code>Align-items:end;</code></mark>, quando eu coloco <b>end</b> ele pega todos o <b>items</b>, e alinhando verticalmente, coloca no final da <b>grade-line</b>. <br>
 
         <div class="imagem">
                     
-                <img  src="../flexbox/imagens/grid-container6.png" alt="imagem" class="img">
+                <img  src="imagens/end.png" alt="imagem" class="img">
 
         </div>
 
