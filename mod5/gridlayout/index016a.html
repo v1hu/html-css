@@ -115,7 +115,7 @@
 
     <article>
 
-                <h3>Align-content:</h3>
+                <h3 style="background-color: red;">Align-content:</h3>
                 
             <p>
                 <b><code>Align</code></b> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>verticalmente</u>, de cima para baixo ou de baixo para cima  <br>
@@ -136,32 +136,50 @@
 
         </div> <br>
 
-        Porém adicionando <mark><code>Align-content:start;</code></mark> quando eu adiciono essa propriedade, em que <b>start</b> é o valor padrão XXXXX
+        Porém adicionando <mark><code>Align-content:start;</code></mark> quando eu adiciono essa propriedade, em que <b>start</b> é o valor padrão, o <b>items</b> se refere a cada um dos quadrados, o <b>content</b> é o conjunto de <b>items</b>(linha vermelha), ele vai pegar e colar todo o conteudo (bloco vermelho) na parte de cima(start), verticalmente pois estamos tratando de <b>align</b>. <br><br>
+
+        Outros valores que podemos adicionar ao <mark><code>Align-content:center;</code></mark>, vai pegar o conteúdo e vai centralizar, vai por o mesmo espaço em cima e embaixo (setas), verticalmente pois estamos tratando de <b>align</b>. <br>
 
         <div class="imagem">
                     
+                <img  src="imagens/content.png" alt="imagem" class="img">
                 <img  src="imagens/content0.png" alt="imagem" class="img">
-                <img  src="imagens/content1.png" alt="imagem" class="img">
 
         </div><br>
 
-        Outros valores que podemos adicionar ao <mark><code>Align-content:XXX;</code></mark>, XXX
+        Outros valores que podemos adicionar ao <mark><code>Align-content:end;</code></mark>, vai pegar o conteudo e vai jogar para o <b>end</b> que é o final do container, verticalmente pois estamos tratando de <b>align</b>.<br>
 
-        Outros valores que podemos adicionar ao <mark><code>Align-content:XXX;</code></mark>, XXX <br>
+        <div class="imagem">
+                    
+                <img  src="imagens/content1.png" alt="imagem" class="img">
+
+        </div>
+
+        Outros valores que podemos adicionar ao <mark><code>Align-content:space-between;</code></mark>, vai configurar o <b>espaço entre eles</b>, ele vai pegar o <b>A</b> que é o primeiro item da primeira linha e o <b>G</b> que é o primeiro item da ultima linha, e os seus irmãos, e vai colar o <b>A</b> em cima e o <b>G</b> em baixo, e o <b>D,E,F</b> que são a track do meio , vai ficar centraliada, ou seja, o espaço entre eles vai ser distribuido igualmente, o <b>space-between</b> são representados pelas <b>setas-duplas</b> na imagem, verticalmente pois estamos tratando de <b>align</b>.     <br>
 
         <div class="imagem">
                     
                 <img  src="imagens/content2.png" alt="imagem" class="img">
+
+        </div>
+
+                Outros valores que podemos adicionar ao <mark><code>Align-content:space-evenly;</code></mark>, ele vai pegar e vai reposicionar os <b>items</b>, e vai botar um espaço acima, abaixo e entre os items que vai ser do mesmo tamanho, mexendo verticalmente no conteudo para que entre as tracks horizontais o espaço seja igual,  , verticalmente pois estamos tratando de <b>align</b>.     <br>
+
+        <div class="imagem">
+                    
                 <img  src="imagens/content3.png" alt="imagem" class="img">
 
         </div>
 
-        Outros valores que podemos adicionar ao <mark><code>Align-content:end;</code></mark>, XXX
+                        Outros valores que podemos adicionar ao <mark><code>Align-content:space-around;</code></mark>, vai configurar o <b>espaço ao redor</b>, vai redistribuir também verticalmente, parecido com o <b>space-between</b>, ele vai distribuir para que acima e abaixo de cada <b>items</b> tenha o exatamente o mesmo espaço, so que o primeiro e o ultimo item vao ficar mais perto da borda, o <b>space-around</b> ele tem o mesmo espaço ao redo do items, sendo que entre as tracks horizontais que não sao a primeira e a ultima, o espaço fica <b>"dobrado"</b>(setas-duplas) porque ele tem vários <b>items</b> dentro,  verticalmente pois estamos tratando de <b>align</b>.      <br>
+
         <div class="imagem">
                     
                 <img  src="imagens/content4.png" alt="imagem" class="img">
 
         </div>
+
+        
 
         </p>
         </article>
@@ -169,7 +187,7 @@
 
 <article>
 
-                <h3>Justify-content:</h3>
+                <h3 style="background-color: red;">Justify-content:</h3>
                 
             <p>
                 <b><code>Justify</code></b> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>horizontalmente</u>, da esquerda para direita o da direita para esquerda.  <br>
@@ -190,40 +208,60 @@
 
         </div> <br>
 
-        Porém adicionando <mark><code>Justify-content:XXX;</code></mark> XXX
+        Porém adicionando <mark><code>Justify-content:start;</code></mark> quando eu adiciono essa propriedade, em que <b>start</b> é o valor padrão, o <b>items</b> se refere a cada um dos quadrados, o <b>content</b> é o conjunto de <b>items</b>(linha vermelha), ele vai pegar e colar todo o conteudo (bloco vermelho) na parte de cima(start), horizontalmente pois estamos tratando de <b>Justify</b>.
 
         <div class="imagem">
                     
-                <img  src="imagens/content5.png" alt="imagem" class="img">
-                <img  src="imagens/content6.png" alt="imagem" class="img">
+                <img  src="imagens/justify1.png" alt="imagem" class="img">
 
         </div><br>
 
-        Outros valores que podemos adicionar ao <mark><code>Justify-content:XXX;</code></mark>, qXXX
-
-        Outros valores que podemos adicionar ao <mark><code>Justify-content:center;</code></mark>, quando eu coloco <b>center</b> ele pega todos o <b>items</b>, e alinhando horizontalmente, e ficam no meio da <b>grade-line</b>. <br>
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:center;</code></mark>, vai pegar o conteúdo e vai centralizar, vai por o mesmo espaço na direita e esquerda (setas), horizontalmente pois estamos tratando de <b>Justify</b>.
 
         <div class="imagem">
                     
-                <img  src="imagens/content7.png" alt="imagem" class="img">
-                <img  src="imagens/content8.png" alt="imagem" class="img">
+                <img  src="imagens/justify2.png" alt="imagem" class="img">
 
         </div>
 
-        Outros valores que podemos adicionar ao <mark><code>Justify-content:end;</code></mark>, quando eu coloco <b>end</b> ele pega todos o <b>items</b>, e alinhando horizontalmente, coloca no final da <b>grade-line</b>. <br>
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:end;</code></mark>, quando eu coloco <b>end</b>(direita) ele pega todos o <b>items</b>, e alinhando horizontalmente, coloca no final da <b>grade-line</b>. <br>
 
         <div class="imagem">
                     
-                <img  src="imagens/content9.png" alt="imagem" class="img">
+                <img  src="imagens/justify3.png" alt="imagem" class="img">
 
         </div>
 
+
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:space-between;</code></mark>, vai configurar o <b>espaço entre eles</b>, ele vai pegar o <b>A</b> que é o primeiro item da primeira linha e o <b>G</b> que é o primeiro item da ultima linha, e os seus irmãos, e vai colar o <b>A</b> na direita e o <b>G</b> na esquerda, vai pegar o primeiro e o ultimo horizontais e colar nas e colar nas suas extremidades, e o <b>D,E,F</b> que são a track do meio , vai ficar centraliada, ou seja, o espaço entre eles vai ser distribuido igualmente, o <b>space-between</b> são representados pelas <b>setas-duplas</b> na imagem, horizontalmente pois estamos tratando de <b>Justify</b>.     <br>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/justify4.png" alt="imagem" class="img">
+
+        </div>
+
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:space-evenly;</code></mark>, vai pegar todos os elementos, e o espaço entre eles inclusive o perto da borda do container vai ser exatamente o mesmo  , horizontalmente pois estamos tratando de <b>Justify</b>.     <br>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/justify5.png" alt="imagem" class="img">
+
+        </div>
+
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:space-around;</code></mark>, vai criar um espaço em volta dele e todos os elementos vao ter o mesmo espaço entre eles, espaço horizontal entre eles (setas-duplas) , horizontalmente pois estamos tratando de <b>Justify</b>.     <br>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/justify5.png" alt="imagem" class="img">
+
+        </div>
         </p>
         </article>
 
         
 
-
+<br><hr>
 </body>
 
                 <p> <a class="botao" href="index016.html">Aula Anterior</a></p>
