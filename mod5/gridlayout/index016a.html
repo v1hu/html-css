@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Grid Layout</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 395px;
+
+            }
+
+
+
+        </style>
+
+</head>
+ 
+
+<body>
+                        
+        <h1> AULA 21a - Propriedades de container para Grids (parte 2) </h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <h3>Principais propriedades do cointainer do Grid Layout (Parte 2)</h3>
+
+            <div class="imagem">
+
+                <img  src="./imagens/propriedades.png" alt="imagem" class="img">
+
+            </div> <br>
+
+            <mark><b><code>Align</code></b></mark> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>verticalmente</u>, de cima para baixo ou de baixo para cima.  <br><br>
+
+            <mark><b><code>Justify</code></b></mark> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>horizontalmente</u>, da direita para esquerda ou esquerda para direita.  <br><br>
+
+
+    </article>
+<br><hr>
+
+    <article>
+
+                <h3>Align-content:</h3>
+                
+            <p>
+                <b><code>Align</code></b> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>verticalmente</u>, de cima para baixo ou de baixo para cima  <br>
+
+                Usando de base os exemplos da aula passada, com um <b>grid 3x3 e 7 items</b>
+        <div class="imagem">
+
+                <img  src="../flexbox/imagens/grid-container.png" alt="imagem" class="img">
+
+        </div> <br>
+
+            Partindo do <b>HTML e CSS</b> dos ultimos exemplos.
+
+        <div class="imagem">
+                    
+                <img  src="../flexbox/imagens/grid-container0.png" alt="imagem" class="img">
+                <img  src="../flexbox/imagens/grid-container5.png" alt="imagem" class="img">
+
+        </div> <br>
+
+        Porém adicionando <mark><code>Align-content:start;</code></mark> quando eu adiciono essa propriedade, em que <b>start</b> é o valor padrão XXXXX
+
+        <div class="imagem">
+                    
+                <img  src="imagens/content0.png" alt="imagem" class="img">
+                <img  src="imagens/content1.png" alt="imagem" class="img">
+
+        </div><br>
+
+        Outros valores que podemos adicionar ao <mark><code>Align-content:XXX;</code></mark>, XXX
+
+        Outros valores que podemos adicionar ao <mark><code>Align-content:XXX;</code></mark>, XXX <br>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/content2.png" alt="imagem" class="img">
+                <img  src="imagens/content3.png" alt="imagem" class="img">
+
+        </div>
+
+        Outros valores que podemos adicionar ao <mark><code>Align-content:end;</code></mark>, XXX
+        <div class="imagem">
+                    
+                <img  src="imagens/content4.png" alt="imagem" class="img">
+
+        </div>
+
+        </p>
+        </article>
+<br><hr>
+
+<article>
+
+                <h3>Justify-content:</h3>
+                
+            <p>
+                <b><code>Justify</code></b> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>horizontalmente</u>, da esquerda para direita o da direita para esquerda.  <br>
+
+                Usando de base os exemplos da aula passada, com um <b>grid 3x3 e 7 items</b>
+        <div class="imagem">
+
+                <img  src="../flexbox/imagens/grid-container.png" alt="imagem" class="img">
+
+        </div> <br>
+
+            Partindo do <b>HTML e CSS</b> dos ultimos exemplos.
+
+        <div class="imagem">
+                    
+                <img  src="../flexbox/imagens/grid-container0.png" alt="imagem" class="img">
+                <img  src="../flexbox/imagens/grid-container5.png" alt="imagem" class="img">
+
+        </div> <br>
+
+        Porém adicionando <mark><code>Justify-content:XXX;</code></mark> XXX
+
+        <div class="imagem">
+                    
+                <img  src="imagens/content5.png" alt="imagem" class="img">
+                <img  src="imagens/content6.png" alt="imagem" class="img">
+
+        </div><br>
+
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:XXX;</code></mark>, qXXX
+
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:center;</code></mark>, quando eu coloco <b>center</b> ele pega todos o <b>items</b>, e alinhando horizontalmente, e ficam no meio da <b>grade-line</b>. <br>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/content7.png" alt="imagem" class="img">
+                <img  src="imagens/content8.png" alt="imagem" class="img">
+
+        </div>
+
+        Outros valores que podemos adicionar ao <mark><code>Justify-content:end;</code></mark>, quando eu coloco <b>end</b> ele pega todos o <b>items</b>, e alinhando horizontalmente, coloca no final da <b>grade-line</b>. <br>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/content9.png" alt="imagem" class="img">
+
+        </div>
+
+        </p>
+        </article>
+
+        
+
+
+</body>
+
+                <p> <a class="botao" href="index016.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index017.html">Próxima Aula</a></p>
+
+
+</html>
