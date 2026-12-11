@@ -5,11 +5,11 @@
 
 <head>
 
-        <meta charset="UTF-8">
+                        <meta charset="UTF-8">
 
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <title>Grid Layout</title>
+                        <title>Grid Layout</title>
 
         <style>
 
@@ -18,25 +18,14 @@
             * {
 
                     font-family: Arial, Helvetica, sans-serif;
-                    margin: 0;
-                    padding: 0;
-                    text-align: center;
-                    line-height: 2;
 
-                }
+}
 
             code {
 
                     font-family: 'JetBrains Mono';
 
-            }
-
-            article {
-
-                    max-width: 800px;
-                    margin: auto;
 }
-
 
 
 /*---------- BOTAO CONFIG ---------------------------*/
@@ -72,14 +61,35 @@
                     gap: 10px;
                     flex-wrap: wrap;
 
-            }
+}
 
             .imagem img {
 
-                width: 395px;
+                    width: 395px;
+
+}
+
+/*---------- DIV CONTAINER ---------------------------*/
+
+            div.container {
+                
+                    border: 3px solid blue;
+                    height: 250px;
+                    display: grid;
+                    grid-template-columns: auto auto auto;
+                    grid-template-rows: auto auto auto;
+                    gap: 5px;
+
 
             }
 
+           div.item {
+                
+                    border: 3px solid red;
+                    padding: 5px;   
+                     
+
+            }    
 
 
         </style>
@@ -91,20 +101,43 @@
                         
         <h1> AULA 20 - CSS Grid Layout na prática (parte 1) </h1>
 
+        
+<div class="container">
+
+        <div class="item">A</div>
+
+        <div class="item">B</div>
+
+        <div class="item">C</div>
+
+        <div class="item">D</div>
+
+        <div class="item">E</div>
+
+        <div class="item">F</div>
+
+        <div class="item">G</div>
+
+        <div class="item">H</div>
+
+        <div class="item">I</div>
+
+</div><br>
+
+<div class="imagem">
+        
+        HTML <img src="imagens/grid-html1.png" alt="">
+        CSS <img src="imagens/grid-css1.png" alt="">
+
+</div>
+
 
 <br><hr><br>
-
-
-
-
-
-
-
 </body>
 
-                <p> <a class="botao" href="index013.html">Aula Anterior</a></p>
+                <p> <a class="botao" href="index014.html">Aula Anterior</a></p>
 
-                <p> <a class="botao" href="index015.html">Próxima Aula</a></p>
+                <p> <a class="botao" href="index016.html">Próxima Aula</a></p>
 
 
 </html>
