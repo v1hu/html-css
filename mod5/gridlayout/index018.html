@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Grid Layout</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 600px;
+
+            }
+
+
+
+        </style>
+
+</head>
+ 
+
+<body>
+                        
+        <h1> AULA 21 - Propriedades de container para Grids (parte 3) </h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <h3>Principais propriedades do cointainer do Grid Layout (Parte 3)</h3>
+
+
+
+            <div class="imagem">
+
+                <img  src="imagens/propriedade.png" alt="imagem" class="img">
+
+            </div> <br>
+
+            <mark><b><code>Align</code></b></mark> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>verticalmente</u>, de cima para baixo ou de baixo para cima.  <br><br>
+
+            <mark><b><code>Justify</code></b></mark> tanto <b>items</b> quanto <b>content</b> server para alinhar <u>horizontalmente</u>, da direita para esquerda ou esquerda para direita.  <br><br>
+
+
+    </article>
+<br><hr>
+
+    <article>
+
+                <h3 style="background-color: red;">Grid-auto-row:</h3>
+                
+
+ <br>
+
+            Nesse exemplo nos vamos preencher completamente o <b>grid</b> com as letras <b>H,I</b>,  isso é oque a gente chama de <b>grid explicito</b>.
+
+        <div class="imagem">
+                <img  src="imagens/container.png" alt="imagem" class="img">
+
+        </div> <br>
+
+        Porém existem possibilidade de nesse grid 3x3 só cabe 9 items, mas se o sistema entregar celulas a mais? a gente imagina que ele vai se comportar igual aos outros elementos, e não é isso que acontece, porque meu grid explicito está configurado para <b><code>grid-template-colums: auto auto auto</code></b>, ou seja, <b>3columns</b> e o meu <b><code>grid-template-row: 100px 100px 100px</code></b>, ou seja, <b>3rows</b> então só caberia no maximo <b>9items</b>, só caberia de <b>A até I</b>, o <b>J</b> já está fazendo parte do nosso <b>grid implicito</b>, ou seja, ele vai fazer o grid não vai dar error, não vai ficar escondido, mas ele não foi definido ainda, vai acrescentar a nova linha, mas ela não segue as dimensões das áreas <b>explicitadas</b>, o <b>J</b> vai aparecer da altura exata do conteudo, no caso a própria letra <b>J</b>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/container0.png" alt="imagem" class="img">
+
+        </div><br>
+
+        Para resolver esse problema, para eu ter meu <b>grid explicito</b>, de <u>3rows/3columns</u>, e para quando ele adicionar uma nova linha, essa linha ter uma altura automatica de <code>100px</code> é só eu acrescentar <mark><b><code>grid-auto-row:100px</code></b></mark>.
+
+        <div class="imagem">
+                    
+                <img  src="imagens/grid-row.png" alt="imagem" class="img">
+
+        </div>
+
+        O mesmo por acontecer com as <b>columns</b>, se adicionar-mos mais um <b>items</b>, que não esteja dentro do <b>grid explicito</b>, ele também não vai responder igual ao outros elementos, so quando adicionar-mos <mark><b><code>grid-auto-column:100px</code></b></mark>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/grid-row0.png" alt="imagem" >
+                <img  src="imagens/grid-row1.png" alt="imagem" class="img">
+
+        </div>
+
+        
+        </article>
+<br><hr>
+
+<article>
+
+                <h3 style="background-color: red;">SHORTHANDS:</h3> <br>
+                
+            <p>
+                <b><mark>place-items e place-content:</mark></b> o align item e o justify item são configurados em conjuntos, e para isso existe essa propriedade, vai configurar de forma simplificada, a ordem é <b>align &gt; justify</b>
+        <div class="imagem">
+
+                <img  src="imagens/short.png" alt="imagem" class="img">
+                <img  src="imagens/short0.png" alt="imagem" class="img">
+
+        </div> <br>
+
+            <b><mark>grid-template:</mark></b> simplifica a configuração dos <b>grid-template-colums</b> e <b>grid-template-row</b>, a ordem é <b>row &gt; column</b>
+
+        <div class="imagem">
+                    
+                <img  src="imagens/short1.png" alt="imagem" class="img">
+                <img  src="imagens/short2.png" alt="imagem" class="img">
+
+        </div> <br>
+
+
+        </p>
+        </article>
+
+  <br><hr>      
+
+
+</body>
+
+                <p> <a class="botao" href="index017.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index019.html">Próxima Aula</a></p>
+
+
+</html>
