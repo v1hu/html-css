@@ -97,13 +97,13 @@
 
     <article>
         
-                <h3>Principais propriedades do cointainer do Grid Layout (Parte 3)</h3>
+                <h3>Principais propriedades do cointainer do Grid Layout (Parte 4)</h3>
 
 
 
             <div class="imagem">
 
-                <img  src="imagens/propriedade.png" alt="imagem" class="img">
+                <img  src="imagens/propriedade0.png" alt="imagem" class="img">
 
             </div> <br>
 
@@ -117,71 +117,75 @@
 
     <article>
 
-                <h3 style="background-color: red;">Grid-auto-row:</h3>
+                <h3 style="background-color: red;">repeat ():</h3>
                 
 
  <br>
 
-            Nesse exemplo nos vamos preencher completamente o <b>grid</b> com as letras <b>H,I</b>,  isso é oque a gente chama de <b>grid explicito</b>.
+            Com essas novas propriedades vamos dar mais precisão ao nosso <b>grid</b>, porque até então, a gente trabalhou com <b>grid</b> simetrico, ou seja, todas as <b>column</b> e <b>rows</b>, eram da mesma largura e da mesma altura, e nem sempre fuciona assim e com essas propriedades vamos aprender a fazer essa distinção. <br> <br>
+
+            Vamos usar o <b>grid 3x3</b> de exemplo, temos 3 valores <b>"auto"</b> iguais em repetição, podemos então substituir por <mark><b><code>repeat(3,auto);</code></b></mark>, ele é uma função não esquercer dos parenteses, e vou colocar dois parametros, quantas vezes eu vou repetir <b>(3)</b>, e qual o valor que eu quero repetir <b>("auto" / 100px)</b>.
 
         <div class="imagem">
-                <img  src="imagens/container.png" alt="imagem" class="img">
+                <img  src="imagens/repeat.png" alt="imagem" class="img">
+                <img  src="imagens/repeat0.png" alt="imagem" class="img">
 
         </div> <br>
 
-        Porém existem possibilidade de nesse grid 3x3 só cabe 9 items, mas se o sistema entregar celulas a mais? a gente imagina que ele vai se comportar igual aos outros elementos, e não é isso que acontece, porque meu grid explicito está configurado para <b><code>grid-template-colums: auto auto auto</code></b>, ou seja, <b>3columns</b> e o meu <b><code>grid-template-row: 100px 100px 100px</code></b>, ou seja, <b>3rows</b> então só caberia no maximo <b>9items</b>, só caberia de <b>A até I</b>, o <b>J</b> já está fazendo parte do nosso <b>grid implicito</b>, ou seja, ele vai fazer o grid não vai dar error, não vai ficar escondido, mas ele não foi definido ainda, vai acrescentar a nova linha, mas ela não segue as dimensões das áreas <b>explicitadas</b>, o <b>J</b> vai aparecer da altura exata do conteudo, no caso a própria letra <b>J</b>
+        <h3 style="background-color: greenyellow;"> SHORTHAND</h3>
 
         <div class="imagem">
                     
-                <img  src="imagens/container0.png" alt="imagem" class="img">
+                <img  src="imagens/repeat1.png" alt="imagem" class="img">
 
         </div><br>
 
-        Para resolver esse problema, para eu ter meu <b>grid explicito</b>, de <u>3rows/3columns</u>, e para quando ele adicionar uma nova linha, essa linha ter uma altura automatica de <code>100px</code> é só eu acrescentar <mark><b><code>grid-auto-row:100px</code></b></mark>.
-
-        <div class="imagem">
-                    
-                <img  src="imagens/grid-row.png" alt="imagem" class="img">
-
-        </div>
-
-        O mesmo por acontecer com as <b>columns</b>, se adicionar-mos mais um <b>items</b>, que não esteja dentro do <b>grid explicito</b>, ele também não vai responder igual ao outros elementos, so quando adicionar-mos <mark><b><code>grid-auto-column:100px</code></b></mark>
-
-        <div class="imagem">
-                    
-                <img  src="imagens/grid-row0.png" alt="imagem" >
-                <img  src="imagens/grid-row1.png" alt="imagem" class="img">
-
-        </div>
-
+        
         
         </article>
 <br><hr>
 
-<article>
+    <article>
 
-                <h3 style="background-color: red;">SHORTHANDS:</h3> <br>
+                <h3 style="background-color: red;">fraction:</h3>
                 
-            <p>
-                <b><mark>place-items e place-content:</mark></b> o align item e o justify item são configurados em conjuntos, e para isso existe essa propriedade, vai configurar de forma simplificada, a ordem é <b>align &gt; justify</b>
-        <div class="imagem">
 
-                <img  src="imagens/short.png" alt="imagem" class="img">
-                <img  src="imagens/short0.png" alt="imagem" class="img">
+ <br>
+
+            Imaginando que esse <b>container</b> está com <code>1500px</code> de largura, botamos a propriedade com valores <b>"auto"</b>, criamos 3 <b>item</b>,elas vão ter a <u>largura</u> calculada automaticamente para terem o mesmo tamanho no caso <code>500px</code>, podemos substituir o <b>"auto"</b> por outra medida <b>1fr</b>, que significa <b><u>fraction</u></b>,ou seja, quando eu utilizar um <b>template</b> tanto para <b>column/row</b>, e a gente utilizar fraction vamos ter que fazer um conta simples de soma, então se eu tenho <b>1fr 1fr 1fr = 3 / 1500px = 500px = 1fr (nesse exemplo)</b>, é bom sempre se usar <b>fraction quando se usa grid</b>
+
+        <div class="imagem">
+                <img  src="imagens/repeat2.png" alt="imagem" class="img">
+                <img  src="imagens/repeat3.png" alt="imagem" class="img">
 
         </div> <br>
 
-            <b><mark>grid-template:</mark></b> simplifica a configuração dos <b>grid-template-colums</b> e <b>grid-template-row</b>, a ordem é <b>row &gt; column</b>
+                    Imaginando que esse <b>container</b> está com <code>1500px</code> de largura, botamos a propriedade com valores <b>"auto"</b>, criamos 3 <b>item</b>,elas vão ter a <u>largura</u> calculada automaticamente para terem o mesmo tamanho no caso <code>500px</code>, e se eu quisesse que o <b>item B</b> tivesse o dobro da largura padrão dos outros <b>item A C</b>, com o <b>"auto"</b> não conseguimos dar essa precisão, então eu consigo fazer essa declaração onde o <b>B é o dobro da largura padrão do A/C</b>, usando <b>fraction</b> ficaria <b><code>1fr 2fr 1fr </code></b>, a primeira coluna tem 1 fr, a ultima coluna tem 1fr e a coluna do meio 2fr, estamos assim dividindo em <b>3 partes e em <u>4 fractions(1fr + 2fr + 1fr)</u></b>, sendo assim, ele vai pegar a <b>largura total do container</b> e dividir pelo <b>numero de fraction</b>s <b><code>1500px/4 = 375px</code></b>, então: <br>
+                    <mark>
+                            <b>item A</b> tem <b><code>1fr = 1fração = 375px</code></b> <br>
+                            <b>item B</b> tem <b><code>2fr = 2frações = 375px * 2 = 750px</code></b><br>
+                            <b>item c</b> tem <b><code>1fr = 1fração = 375px</code></b>
+                    </mark>
 
         <div class="imagem">
-                    
-                <img  src="imagens/short1.png" alt="imagem" class="img">
-                <img  src="imagens/short2.png" alt="imagem" class="img">
+                <img  src="imagens/repeat4.png" alt="imagem" class="img">
+                <img  src="imagens/repeat5.png" alt="imagem" class="img">
+
+        </div> <br>
+
+                          Podemos em declarações misturar medidas de <b>pixel fixo, porcentagem(%), e de frações</b>. <br>
+
+                          No exemplo abaixo temos <mark><b><code>grid-template-columns: 100px 20% 1fr 1fr</code></b></mark>, basicamente vamos dividir em 4 pedaços, onde <b><code>100px , 20%</code></b>, vão gerar duas <b>columns</b>, depois temos <b><code>1fr 1fr</code></b>, sem que tivermos uma medida sem ser <b>fraction</b> ela conta como uma medida como um todo, então eu tenho <mark><code>1500px</code></mark> ao todo começamos colocando o primeiro elemento <b>(A)</b> com <mark><code>100px</code></mark> de largura, a proxima <b>column</b> é <mark><code>20% de 1500px = 300px</code></mark> que seria o elemento <b>(B)</b> a porcentagem se baseia no total do <b>container</b>, já a <b>fraction</b> se baseia no valor que sobrou, ou seja, de <mark><b><code>1500px - 300px - 100px = 1100px sobrando</code></b></mark>, desse valor que eu vou fazer as duas fractions <mark><code>1fr 1fr = 1100/2 = 550px</code></mark>, então eu vou ter duas <b>fractions</b> de <code>550px</code> cada e depois podemos usar a shorthand <b><code>repeat(2,1fr);</code></b> para simplificar as <b>fractions</b>. 
+
+        <div class="imagem">
+                <img  src="imagens/repeat6.png" alt="imagem" class="img">
+                <img  src="imagens/repeat7.png" alt="imagem" class="img">
 
         </div> <br>
 
 
-        </p>
+        
+        
         </article>
 
   <br><hr>      
@@ -189,9 +193,9 @@
 
 </body>
 
-                <p> <a class="botao" href="index017.html">Aula Anterior</a></p>
+                <p> <a class="botao" href="index018.html">Aula Anterior</a></p>
 
-                <p> <a class="botao" href="index019.html">Próxima Aula</a></p>
+                <p> <a class="botao" href="index020.html">Próxima Aula</a></p>
 
 
 </html>
