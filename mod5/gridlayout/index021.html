@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+
+<head>
+
+        <meta charset="UTF-8">
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Grid Layout</title>
+
+        <style>
+
+/*--------------- GLOBAL CONFIG ---------------------*/
+
+            * {
+
+                    font-family: Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                    text-align: center;
+                    line-height: 2;
+
+                }
+
+            code {
+
+                    font-family: 'JetBrains Mono';
+
+            }
+
+            article {
+
+                    max-width: 800px;
+                    margin: auto;
+}
+
+
+
+/*---------- BOTAO CONFIG ---------------------------*/
+
+            .botao {
+
+                    width: 120px;
+                    display: block;
+                    margin: 20px auto;
+                    padding: 5px;
+                    background-color: rgb(63, 167, 158);
+                    color: white;
+                    text-decoration: none;
+                    text-align: center;
+                    border: 3px solid black;
+                    text-shadow: 5px;
+
+}
+
+                .botao:hover {
+
+                background-color: red;
+                
+                }
+
+
+/*---------- DIV IMAGEM CONFIG ---------------------------*/
+
+            .imagem {
+
+                    display: flex;
+                    justify-content: center;
+                    gap: 10px;
+                    flex-wrap: wrap;
+
+            }
+
+            .imagem img {
+
+                width: 600px;
+
+            }
+
+
+
+        </style>
+
+</head>
+ 
+
+<body>
+                        
+        <h1> AULA 26 - Propriedades de itens para Grids (parte 1) </h1>
+
+
+<br><hr><br>
+
+
+    <article>
+        
+                <h3>Principais propriedades dos itens do Grid Layout (Parte 3)</h3>
+
+
+
+            <div class="imagem">
+
+                <img  src="imagens/propriedade1.png" alt="imagem" class="img">
+
+            </div> <br>
+
+            
+
+    </article>
+<br><hr>
+
+    <article>
+
+                <h3 style="background-color: red;">grid-row / grid-column (end/start) </h3>
+                
+
+ <br>
+
+            Nessa aula vamos usar de exemplo esse container de base.
+
+        <div class="imagem">
+                <img  src="imagens/item.png" alt="imagem" class="img">
+
+        </div> <br>
+
+        Cada <u>cruzamento das linhas</u> a gente chama de <b>item</b>, no exemplo a gente tem <b>4 colunas e 3 linhas no total de 12 items</b> dentro do grid layout, porém não necessariamente vamos ter 12 items , podemos ter até no <b>max 12 possibilidades de items no meu grid explicito</b>, sendo assim posso usar uma área do grid como uma possibilidade (imagem) para criar um <b>item</b> que contenha determinado espaço chamado <mark><b><code>grid:area</code></b></mark>        
+
+        <div class="imagem">
+                    
+                <img  src="imagens/item0.png" alt="imagem" class="img">
+
+        </div><br>
+
+        Vamos pegar esse grid e de <b>12 items</b> vamos ter apenas <b>3items</b> ou <b>3areas</b>, eles vão se distribuir como na imagem, vamos configurar a <b>caixa 1</b>, onde pode ser nosso layout por exemplo, utilizando a class <b><code>.caixa1</code></b>, o <b>ponto amarelo</b> <u>inicial</u> indica o inicio da <b>row</b> da <b>grid area</b> começando na <mark><b><code>grid-row-start:1</code></b></mark> indo até a <mark><b><code>grid-row-end:2</code></b></mark> <b>ponto amarelo</b> <u>final</u>, e o <b>ponto amarelo</b> indica também o inicio da <b>column</b> da <b>grid area</b> começando na <mark><b><code>grid-column-start:1</code></b></mark> indo até a <mark><b><code>grid-column-end:5</code></b></mark> <b>ponto amarelo</b> <u>final</u>.
+<code></code>
+        <div class="imagem">
+                    
+                <img  src="imagens/item1.png" alt="imagem" class="img">
+
+        </div>
+
+        vamos configurar a <b>caixa 2</b>,  utilizando a class <b><code>.caixa2</code></b>, o <b>ponto amarelo</b> <u>inicial</u> indica o inicio da <b>row</b> da <b>grid area</b> começando na <mark><b><code>grid-row-start:2</code></b></mark> indo até a <mark><b><code>grid-row-end:4</code></b></mark> <b>ponto amarelo</b> <u>final</u>, e o <b>ponto amarelo</b> indica também o inicio da <b>column</b> da <b>grid area</b> começando na <mark><b><code>grid-column-start:1</code></b></mark> indo até a <mark><b><code>grid-column-end:3</code></b></mark> <b>ponto amarelo</b> <u>final</u>.
+
+        <div class="imagem">
+                    
+                <img  src="imagens/item2.png" alt="imagem" >
+
+        </div>
+
+                vamos configurar a <b>caixa 3</b>, utilizando a class <b><code>.caixa3</code></b>, o <b>ponto amarelo</b> <u>inicial</u> indica o inicio da <b>row</b> da <b>grid area</b> começando na <mark><b><code>grid-row-start:2</code></b></mark> indo até a <mark><b><code>grid-row-end:4</code></b></mark> <b>ponto amarelo</b> <u>final</u>, e o <b>ponto amarelo</b> indica também o inicio da <b>column</b> da <b>grid area</b> começando na <mark><b><code>grid-column-start:3</code></b></mark> indo até a <mark><b><code>grid-column-end:5</code></b></mark> <b>ponto amarelo</b> <u>final</u>.
+
+        <div class="imagem">
+                    
+                <img  src="imagens/item3.png" alt="imagem" >
+
+        </div>
+
+        
+        </article>
+<br><hr>
+
+<article>
+
+                <h3 style="background-color: red;">CSS3 GRID :</h3> <br>
+                
+
+        <div class="imagem">
+
+                <img  src="imagens/item4.png" alt="imagem" class="img">
+
+        </div> <br>
+
+
+        </article>
+
+  <br><hr>      
+
+
+</body>
+
+                <p> <a class="botao" href="index020.html">Aula Anterior</a></p>
+
+                <p> <a class="botao" href="index022.html">Próxima Aula</a></p>
+
+
+</html>
