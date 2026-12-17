@@ -114,7 +114,7 @@
 
     <article>
 
-                <h3 style="background-color: red;">grid-row / grid-column (end/start) </h3>
+                <h3 style="background-color: red;">Shorthands </h3>
                 
 
  <br>
@@ -126,7 +126,7 @@
 
         </div> <br>
 
-        Cada <u>cruzamento das linhas</u> a gente chama de <b>item</b>, no exemplo a gente tem <b>4 colunas e 3 linhas no total de 12 items</b> dentro do grid layout, porém não necessariamente vamos ter 12 items , podemos ter até no <b>max 12 possibilidades de items no meu grid explicito</b>, sendo assim posso usar uma área do grid como uma possibilidade (imagem) para criar um <b>item</b> que contenha determinado espaço chamado <mark><b><code>grid:area</code></b></mark>        
+        Podemos representar de outra forma: <b>span = expansão</b>, eu não digo onde é o inicio, nem o final, eu digo onde é o inicio e digo qual vai ser a expansão dele.  
 
         <div class="imagem">
                     
@@ -134,47 +134,35 @@
 
         </div><br>
 
-        Vamos pegar esse grid e de <b>12 items</b> vamos ter apenas <b>3items</b> ou <b>3areas</b>, eles vão se distribuir como na imagem, vamos configurar a <b>caixa 1</b>, onde pode ser nosso layout por exemplo, utilizando a class <b><code>.caixa1</code></b>, o <b>ponto amarelo</b> <u>inicial</u> indica o inicio da <b>row</b> da <b>grid area</b> começando na <mark><b><code>grid-row-start:1</code></b></mark> indo até a <mark><b><code>grid-row-end:2</code></b></mark> <b>ponto amarelo</b> <u>final</u>, e o <b>ponto amarelo</b> indica também o inicio da <b>column</b> da <b>grid area</b> começando na <mark><b><code>grid-column-start:1</code></b></mark> indo até a <mark><b><code>grid-column-end:5</code></b></mark> <b>ponto amarelo</b> <u>final</u>.
+         Simplificando com <b>grid-row:</b> e <b>grid-column:</b>
 <code></code>
         <div class="imagem">
                     
-                <img  src="imagens/item1.png" alt="imagem" class="img">
+                <img  src="imagens/grid-short2.png" alt="imagem" class="img">
 
         </div>
 
-        vamos configurar a <b>caixa 2</b>,  utilizando a class <b><code>.caixa2</code></b>, o <b>ponto amarelo</b> <u>inicial</u> indica o inicio da <b>row</b> da <b>grid area</b> começando na <mark><b><code>grid-row-start:2</code></b></mark> indo até a <mark><b><code>grid-row-end:4</code></b></mark> <b>ponto amarelo</b> <u>final</u>, e o <b>ponto amarelo</b> indica também o inicio da <b>column</b> da <b>grid area</b> começando na <mark><b><code>grid-column-start:1</code></b></mark> indo até a <mark><b><code>grid-column-end:3</code></b></mark> <b>ponto amarelo</b> <u>final</u>.
+        Simplificando com <b>grid-area:</b> <br>
+
+        vermelho : grid-row-start <br>
+        laranja : grid-column-start <br>
+        amarelo : grid-row-end <br>
+        verde : grid-column-end
 
         <div class="imagem">
                     
-                <img  src="imagens/item2.png" alt="imagem" >
+                <img  src="imagens/grid-short3.png" alt="imagem" >
 
         </div>
 
-                vamos configurar a <b>caixa 3</b>, utilizando a class <b><code>.caixa3</code></b>, o <b>ponto amarelo</b> <u>inicial</u> indica o inicio da <b>row</b> da <b>grid area</b> começando na <mark><b><code>grid-row-start:2</code></b></mark> indo até a <mark><b><code>grid-row-end:4</code></b></mark> <b>ponto amarelo</b> <u>final</u>, e o <b>ponto amarelo</b> indica também o inicio da <b>column</b> da <b>grid area</b> começando na <mark><b><code>grid-column-start:3</code></b></mark> indo até a <mark><b><code>grid-column-end:5</code></b></mark> <b>ponto amarelo</b> <u>final</u>.
+        Resumo: <br>
 
         <div class="imagem">
                     
-                <img  src="imagens/item3.png" alt="imagem" >
+                <img  src="imagens/grid-short4.png" alt="imagem" >
 
         </div>
-
-        
-        </article>
-<br><hr>
-
-<article>
-
-                <h3 style="background-color: red;">CSS3 GRID :</h3> <br>
                 
-
-        <div class="imagem">
-
-                <img  src="imagens/item4.png" alt="imagem" class="img">
-
-        </div> <br>
-
-
-        </article>
 
   <br><hr>      
 
